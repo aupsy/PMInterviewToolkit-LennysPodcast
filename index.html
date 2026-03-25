@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PM Interview Toolkit by Ayushman Jain — Lenny's Podcast Insights</title>
+<meta name="description" content="50 behavioral interview story templates for product managers, distilled from Lenny Rachitsky's podcast. Curated by Ayushman Jain. Filter by topic or speaker, then use AI to personalize with your own work stories.">
+<meta property="og:title" content="PM Interview Toolkit by Ayushman Jain — Lenny's Podcast Insights">
+<meta property="og:description" content="50 frameworks from top PMs turned into STAR-format interview story templates. Free resource curated by Ayushman Jain for the PM community.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300..600&display=swap" rel="stylesheet">
+
+<style>
+  /* ========== DESIGN TOKENS ========== */
+  :root {
+    --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+    --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+    --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+    --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
+    --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
+    --text-2xl:  clamp(2rem,     1.2rem  + 2.5vw,  3.5rem);
+
+    --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem;
+    --space-4: 1rem;    --space-5: 1.25rem; --space-6: 1.5rem;
+    --space-8: 2rem;    --space-10: 2.5rem; --space-12: 3rem;
+    --space-16: 4rem;   --space-20: 5rem;   --space-24: 6rem;
+
+    --radius-sm: 0.375rem; --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;  --radius-xl: 1rem;
+    --radius-full: 9999px;
+
+    --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+
+    --content-narrow: 640px;
+    --content-default: 960px;
+    --content-wide: 1280px;
+
+    --font-display: 'Instrument Serif', Georgia, serif;
+    --font-body: 'DM Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  /* ========== LIGHT MODE ========== */
+  :root, [data-theme="light"] {
+    --color-bg:             #f5f4f0;
+    --color-surface:        #f9f8f5;
+    --color-surface-2:      #ffffff;
+    --color-border:         #e0ddd8;
+    --color-divider:        #eae8e4;
+    --color-text:           #1c1a16;
+    --color-text-muted:     #6b6965;
+    --color-text-faint:     #b5b4b0;
+    --color-accent:         #d4500c;
+    --color-accent-hover:   #b23f09;
+    --color-accent-bg:      #fff0ea;
+    --color-accent-subtle:  #fce4d6;
+    --color-tag-product:    #1a5276;
+    --color-tag-product-bg: #e3eef7;
+    --color-tag-growth:     #1e6b3c;
+    --color-tag-growth-bg:  #e2f4eb;
+    --color-tag-leadership: #6b2fa0;
+    --color-tag-leadership-bg: #f2e8fb;
+    --color-tag-decision:   #7c5c00;
+    --color-tag-decision-bg: #fef7e0;
+    --color-tag-comms:      #a0204a;
+    --color-tag-comms-bg:   #fde8ef;
+    --color-tag-strategy:   #0d5a6e;
+    --color-tag-strategy-bg: #e0f3f8;
+    --color-tag-career:     #5a4500;
+    --color-tag-career-bg:  #fdf6e0;
+    --color-tag-research:   #2e5e36;
+    --color-tag-research-bg: #e4f5e8;
+    --color-tag-ops:        #5a3500;
+    --color-tag-ops-bg:     #fdf2e0;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+    --shadow-lg: 0 12px 32px rgba(0,0,0,0.10);
+  }
+
+  /* ========== DARK MODE ========== */
+  [data-theme="dark"] {
+    --color-bg:             #121110;
+    --color-surface:        #1a1917;
+    --color-surface-2:      #211f1d;
+    --color-border:         #2e2c29;
+    --color-divider:        #262421;
+    --color-text:           #d8d6d3;
+    --color-text-muted:     #7a7875;
+    --color-text-faint:     #4d4c4a;
+    --color-accent:         #e8733e;
+    --color-accent-hover:   #f08550;
+    --color-accent-bg:      #2a1a10;
+    --color-accent-subtle:  #3d2214;
+    --color-tag-product:    #90c4e8;
+    --color-tag-product-bg: #0e2233;
+    --color-tag-growth:     #7acfa0;
+    --color-tag-growth-bg:  #0e2619;
+    --color-tag-leadership: #c49ee8;
+    --color-tag-leadership-bg: #2a1640;
+    --color-tag-decision:   #e8cf80;
+    --color-tag-decision-bg: #2a2000;
+    --color-tag-comms:      #f09ab0;
+    --color-tag-comms-bg:   #331020;
+    --color-tag-strategy:   #80cee8;
+    --color-tag-strategy-bg: #0a2230;
+    --color-tag-career:     #e0cc80;
+    --color-tag-career-bg:  #261e00;
+    --color-tag-research:   #88d4a0;
+    --color-tag-research-bg: #0e2418;
+    --color-tag-ops:        #e0b880;
+    --color-tag-ops-bg:     #261500;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+    --shadow-lg: 0 12px 32px rgba(0,0,0,0.5);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --color-bg: #121110; --color-surface: #1a1917; --color-surface-2: #211f1d;
+      --color-border: #2e2c29; --color-divider: #262421;
+      --color-text: #d8d6d3; --color-text-muted: #7a7875; --color-text-faint: #4d4c4a;
+      --color-accent: #e8733e; --color-accent-hover: #f08550;
+      --color-accent-bg: #2a1a10; --color-accent-subtle: #3d2214;
+    }
+  }
+
+  /* ========== BASE RESET ========== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html {
+    -webkit-text-size-adjust: none; text-size-adjust: none;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility; scroll-behavior: smooth;
+    scroll-padding-top: var(--space-16);
+  }
+  body {
+    min-height: 100dvh; line-height: 1.6;
+    font-family: var(--font-body); font-size: var(--text-base);
+    color: var(--color-text); background-color: var(--color-bg);
+  }
+  img, picture, video, canvas, svg { display: block; max-width: 100%; }
+  input, button, textarea, select { font: inherit; color: inherit; }
+  h1,h2,h3,h4,h5,h6 { text-wrap: balance; line-height: 1.2; }
+  p, li { text-wrap: pretty; }
+  button { cursor: pointer; background: none; border: none; }
+
+  /* ========== HEADER ========== */
+  .site-header {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    padding: var(--space-4) var(--space-6);
+    backdrop-filter: blur(8px);
+  }
+  .header-inner {
+    max-width: var(--content-wide);
+    margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: var(--space-4);
+  }
+  .logo {
+    display: flex; align-items: center; gap: var(--space-3);
+    text-decoration: none; color: var(--color-text);
+  }
+  .logo-mark {
+    width: 32px; height: 32px; flex-shrink: 0;
+  }
+  .logo-text {
+    display: flex; flex-direction: column; gap: 0;
+  }
+  .logo-title {
+    font-family: var(--font-display);
+    font-size: var(--text-sm);
+    font-style: italic;
+    color: var(--color-text);
+    line-height: 1.2;
+  }
+  .logo-sub {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    line-height: 1.2;
+  }
+  .header-actions {
+    display: flex; align-items: center; gap: var(--space-3);
+  }
+  .btn-theme {
+    display: flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px;
+    border-radius: var(--radius-md);
+    color: var(--color-text-muted);
+    transition: color var(--transition), background var(--transition);
+  }
+  .btn-theme:hover { color: var(--color-text); background: var(--color-surface-2); }
+  .btn-linkedin {
+    display: flex; align-items: center; gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-accent);
+    color: white;
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm); font-weight: 500;
+    text-decoration: none;
+    transition: background var(--transition);
+  }
+  .btn-linkedin:hover { background: var(--color-accent-hover); }
+
+  /* ========== HERO ========== */
+  .hero {
+    padding: clamp(var(--space-16), 8vw, var(--space-24)) var(--space-6);
+    max-width: var(--content-default);
+    margin: 0 auto;
+    text-align: center;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: var(--space-2);
+    font-size: var(--text-xs); font-weight: 500; letter-spacing: 0.05em;
+    text-transform: uppercase; color: var(--color-accent);
+    margin-bottom: var(--space-5);
+  }
+  .hero-eyebrow-dot {
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--color-accent); flex-shrink: 0;
+  }
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    font-style: italic;
+    color: var(--color-text);
+    margin-bottom: var(--space-5);
+    line-height: 1.1;
+  }
+  .hero-title em {
+    font-style: normal;
+    color: var(--color-accent);
+  }
+  .hero-desc {
+    font-size: var(--text-base);
+    color: var(--color-text-muted);
+    max-width: 600px;
+    margin: 0 auto var(--space-8);
+    line-height: 1.7;
+  }
+  .hero-stats {
+    display: flex; align-items: center; justify-content: center;
+    gap: var(--space-8); flex-wrap: wrap;
+    padding: var(--space-6) 0;
+    border-top: 1px solid var(--color-divider);
+    border-bottom: 1px solid var(--color-divider);
+    margin-bottom: var(--space-10);
+  }
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    color: var(--color-text);
+    display: block; line-height: 1;
+    margin-bottom: var(--space-1);
+  }
+  .stat-label { font-size: var(--text-xs); color: var(--color-text-muted); }
+
+  /* ========== HOW TO USE SECTION ========== */
+  .how-section {
+    padding: var(--space-16) var(--space-6);
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .how-inner {
+    max-width: var(--content-default);
+    margin: 0 auto;
+  }
+  .section-label {
+    font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--color-accent);
+    margin-bottom: var(--space-3);
+  }
+  .how-title {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-style: italic;
+    color: var(--color-text);
+    margin-bottom: var(--space-10);
+  }
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-6);
+  }
+  .step-card {
+    background: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+  }
+  .step-num {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: var(--color-accent);
+    color: white;
+    font-size: var(--text-sm); font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: var(--space-4);
+    flex-shrink: 0;
+  }
+  .step-title {
+    font-size: var(--text-base); font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--space-2);
+  }
+  .step-desc {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    line-height: 1.6;
+  }
+
+  /* ========== AI PROMPT PANEL ========== */
+  .prompt-section {
+    padding: var(--space-16) var(--space-6);
+    background: var(--color-accent-bg);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .prompt-inner { max-width: var(--content-default); margin: 0 auto; }
+  .prompt-header {
+    display: flex; align-items: flex-start; justify-content: space-between;
+    gap: var(--space-6); flex-wrap: wrap;
+    margin-bottom: var(--space-6);
+  }
+  .prompt-headline {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-style: italic;
+    color: var(--color-text);
+  }
+  .prompt-box {
+    background: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+  .prompt-tabs {
+    display: flex; border-bottom: 1px solid var(--color-border);
+    background: var(--color-surface);
+  }
+  .prompt-tab {
+    padding: var(--space-3) var(--space-5);
+    font-size: var(--text-sm); color: var(--color-text-muted);
+    border-bottom: 2px solid transparent;
+    transition: color var(--transition), border-color var(--transition);
+  }
+  .prompt-tab.active {
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    font-weight: 500;
+  }
+  .prompt-content { padding: var(--space-5); }
+  .prompt-text {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    white-space: pre-wrap;
+    font-family: var(--font-body);
+  }
+  .prompt-text strong { color: var(--color-text); font-weight: 600; }
+  .prompt-footer {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: var(--space-4) var(--space-5);
+    border-top: 1px solid var(--color-border);
+    background: var(--color-surface);
+    gap: var(--space-3); flex-wrap: wrap;
+  }
+  .prompt-note { font-size: var(--text-xs); color: var(--color-text-faint); }
+  .btn-copy {
+    display: flex; align-items: center; gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-accent);
+    color: white;
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm); font-weight: 500;
+    transition: background var(--transition);
+  }
+  .btn-copy:hover { background: var(--color-accent-hover); }
+  .btn-copy.copied { background: #2e7d4a; }
+
+  /* ========== FILTER BAR ========== */
+  .filter-section {
+    padding: var(--space-8) var(--space-6) var(--space-4);
+    position: sticky; top: 65px; z-index: 50;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-divider);
+  }
+  .filter-inner {
+    max-width: var(--content-wide); margin: 0 auto;
+    display: flex; flex-direction: column; gap: var(--space-4);
+  }
+  .search-bar {
+    position: relative;
+  }
+  .search-input {
+    width: 100%;
+    padding: var(--space-3) var(--space-4) var(--space-3) 2.75rem;
+    background: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    color: var(--color-text);
+    outline: none;
+    transition: border-color var(--transition), box-shadow var(--transition);
+  }
+  .search-input:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 15%, transparent);
+  }
+  .search-input::placeholder { color: var(--color-text-faint); }
+  .search-icon {
+    position: absolute; left: var(--space-4); top: 50%;
+    transform: translateY(-50%); color: var(--color-text-faint);
+    pointer-events: none;
+  }
+  .filter-chips {
+    display: flex; flex-wrap: wrap; gap: var(--space-2);
+  }
+  .filter-chip {
+    padding: var(--space-1) var(--space-3);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    font-size: var(--text-xs); font-weight: 500;
+    color: var(--color-text-muted);
+    cursor: pointer;
+    transition: all var(--transition);
+    white-space: nowrap;
+  }
+  .filter-chip:hover { border-color: var(--color-accent); color: var(--color-accent); }
+  .filter-chip.active {
+    background: var(--color-accent-subtle);
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+  .filter-count {
+    font-size: var(--text-xs); color: var(--color-text-muted);
+    margin-left: auto; white-space: nowrap; align-self: center;
+  }
+
+  /* ========== INSIGHTS GRID ========== */
+  .insights-section {
+    padding: var(--space-8) var(--space-6) var(--space-20);
+  }
+  .insights-inner { max-width: var(--content-wide); margin: 0 auto; }
+  .insights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: var(--space-5);
+  }
+
+  /* ========== INSIGHT CARD ========== */
+  .card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    display: flex; flex-direction: column;
+    overflow: hidden;
+    transition: box-shadow var(--transition), transform var(--transition);
+    cursor: pointer;
+  }
+  .card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .card.expanded { box-shadow: var(--shadow-lg); }
+  .card-header { padding: var(--space-5) var(--space-5) var(--space-4); }
+  .card-meta {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: var(--space-3);
+  }
+  .card-num {
+    font-size: var(--text-xs); color: var(--color-text-faint); font-weight: 600;
+  }
+  .card-expand-icon {
+    color: var(--color-text-faint);
+    transition: transform var(--transition), color var(--transition);
+    flex-shrink: 0;
+  }
+  .card.expanded .card-expand-icon { transform: rotate(45deg); color: var(--color-accent); }
+  .card-title {
+    font-size: var(--text-base); font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--space-3);
+    line-height: 1.3;
+  }
+  .card-speaker {
+    display: flex; align-items: center; gap: var(--space-2);
+    font-size: var(--text-xs); color: var(--color-text-muted);
+  }
+  .speaker-avatar {
+    width: 24px; height: 24px; border-radius: 50%;
+    background: var(--color-accent-subtle);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 10px; font-weight: 700;
+    color: var(--color-accent); flex-shrink: 0;
+  }
+  .card-tags {
+    display: flex; flex-wrap: wrap; gap: var(--space-1);
+    padding: 0 var(--space-5) var(--space-4);
+  }
+  .tag {
+    padding: 2px var(--space-2);
+    border-radius: var(--radius-sm);
+    font-size: 11px; font-weight: 500;
+  }
+  .tag-product    { background: var(--color-tag-product-bg);    color: var(--color-tag-product); }
+  .tag-growth     { background: var(--color-tag-growth-bg);     color: var(--color-tag-growth); }
+  .tag-leadership { background: var(--color-tag-leadership-bg); color: var(--color-tag-leadership); }
+  .tag-decision   { background: var(--color-tag-decision-bg);   color: var(--color-tag-decision); }
+  .tag-comms      { background: var(--color-tag-comms-bg);      color: var(--color-tag-comms); }
+  .tag-strategy   { background: var(--color-tag-strategy-bg);   color: var(--color-tag-strategy); }
+  .tag-career     { background: var(--color-tag-career-bg);     color: var(--color-tag-career); }
+  .tag-research   { background: var(--color-tag-research-bg);   color: var(--color-tag-research); }
+  .tag-ops        { background: var(--color-tag-ops-bg);        color: var(--color-tag-ops); }
+
+  .card-takeaway {
+    padding: 0 var(--space-5) var(--space-5);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    font-style: italic;
+    border-bottom: 1px solid var(--color-divider);
+  }
+
+  /* Card expanded content */
+  .card-body {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+  }
+  .card.expanded .card-body { display: flex; }
+
+  .card-section { padding: var(--space-5); border-bottom: 1px solid var(--color-divider); }
+  .card-section:last-child { border-bottom: none; }
+  .card-section-label {
+    font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--color-accent);
+    margin-bottom: var(--space-3);
+  }
+  .card-section-text {
+    font-size: var(--text-sm); color: var(--color-text-muted);
+    line-height: 1.7;
+  }
+
+  /* Story Template box */
+  .story-template-box {
+    background: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    font-size: var(--text-sm);
+    color: var(--color-text);
+    line-height: 1.8;
+    white-space: pre-wrap;
+    font-family: var(--font-body);
+  }
+  .story-template-box .sar-label {
+    font-weight: 700; color: var(--color-accent);
+  }
+  .card-actions {
+    padding: var(--space-4) var(--space-5);
+    display: flex; gap: var(--space-3); flex-wrap: wrap;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-divider);
+  }
+  .btn-use-ai {
+    flex: 1; min-width: 140px;
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-accent);
+    color: white;
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm); font-weight: 500;
+    text-align: center;
+    transition: background var(--transition);
+  }
+  .btn-use-ai:hover { background: var(--color-accent-hover); }
+  .btn-copy-template {
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm); font-weight: 500;
+    transition: all var(--transition);
+    display: flex; align-items: center; gap: var(--space-2);
+  }
+  .btn-copy-template:hover {
+    border-color: var(--color-accent); color: var(--color-accent);
+  }
+
+  /* ========== MODAL ========== */
+  .modal-overlay {
+    position: fixed; inset: 0; z-index: 200;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(4px);
+    display: flex; align-items: center; justify-content: center;
+    padding: var(--space-6);
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.2s;
+  }
+  .modal-overlay.open { opacity: 1; pointer-events: auto; }
+  .modal {
+    background: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    width: 100%; max-width: 640px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: var(--shadow-lg);
+    transform: scale(0.95);
+    transition: transform 0.2s;
+  }
+  .modal-overlay.open .modal { transform: scale(1); }
+  .modal-header {
+    padding: var(--space-5) var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    display: flex; align-items: flex-start; justify-content: space-between;
+    gap: var(--space-4);
+    position: sticky; top: 0;
+    background: var(--color-surface-2); z-index: 1;
+  }
+  .modal-title {
+    font-family: var(--font-display);
+    font-size: var(--text-lg); font-style: italic;
+    color: var(--color-text);
+  }
+  .modal-close {
+    width: 32px; height: 32px; flex-shrink: 0;
+    border-radius: var(--radius-md);
+    color: var(--color-text-muted);
+    display: flex; align-items: center; justify-content: center;
+    transition: all var(--transition);
+  }
+  .modal-close:hover { background: var(--color-surface); color: var(--color-text); }
+  .modal-body { padding: var(--space-5) var(--space-6); }
+  .modal-insight-ref {
+    background: var(--color-accent-bg);
+    border: 1px solid var(--color-accent-subtle);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    margin-bottom: var(--space-5);
+    font-size: var(--text-sm); color: var(--color-text-muted);
+    line-height: 1.6;
+  }
+  .modal-insight-ref strong { color: var(--color-accent); font-weight: 600; }
+  .modal-prompt-area {
+    width: 100%;
+    min-height: 280px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    resize: vertical;
+    outline: none;
+    font-family: var(--font-body);
+    transition: border-color var(--transition);
+  }
+  .modal-prompt-area:focus { border-color: var(--color-accent); }
+  .modal-footer {
+    padding: var(--space-5) var(--space-6);
+    border-top: 1px solid var(--color-border);
+    display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap;
+  }
+  .btn-primary {
+    display: flex; align-items: center; gap: var(--space-2);
+    padding: var(--space-3) var(--space-6);
+    background: var(--color-accent); color: white;
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm); font-weight: 600;
+    transition: background var(--transition);
+  }
+  .btn-primary:hover { background: var(--color-accent-hover); }
+  .btn-secondary {
+    padding: var(--space-3) var(--space-5);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm);
+    transition: all var(--transition);
+  }
+  .btn-secondary:hover { color: var(--color-text); border-color: var(--color-text-muted); }
+  .modal-tip {
+    font-size: var(--text-xs); color: var(--color-text-faint);
+    line-height: 1.5;
+  }
+
+  /* ========== EMPTY STATE ========== */
+  .empty-state {
+    grid-column: 1/-1;
+    text-align: center;
+    padding: var(--space-20) var(--space-6);
+  }
+  .empty-state-icon { font-size: 2.5rem; margin-bottom: var(--space-4); opacity: 0.5; }
+  .empty-title { font-size: var(--text-lg); color: var(--color-text-muted); }
+
+  /* ========== FOOTER ========== */
+  .site-footer {
+    padding: var(--space-10) var(--space-6);
+    border-top: 1px solid var(--color-border);
+    background: var(--color-surface);
+  }
+  .footer-inner {
+    max-width: var(--content-wide); margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: var(--space-6); flex-wrap: wrap;
+  }
+  .footer-credit { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.6; }
+  .footer-credit a { color: var(--color-accent); text-decoration: none; }
+  .footer-credit a:hover { text-decoration: underline; }
+  .footer-right { font-size: var(--text-xs); color: var(--color-text-faint); text-align: right; line-height: 1.6; }
+  .footer-right a { color: var(--color-text-faint); text-decoration: none; }
+  .footer-right a:hover { color: var(--color-text-muted); }
+
+  /* ========== RESPONSIVE ========== */
+  @media (max-width: 600px) {
+    .insights-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: var(--space-5); }
+    .steps-grid { grid-template-columns: 1fr; }
+    .header-actions .btn-linkedin span { display: none; }
+  }
+  @media (max-width: 900px) {
+    .filter-section { top: 57px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PM Toolkit Logo">
+        <rect width="32" height="32" rx="8" fill="#e8733e"/>
+        <path d="M8 22 L8 12 L14 12 Q18 12 18 16 Q18 20 14 20 L8 20" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M21 12 L24 22 M21 17 L26 17" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-title">PM Interview Toolkit by Ayushman Jain</span>
+        <span class="logo-sub">50 insights from Lenny's Podcast</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <button class="btn-theme" data-theme-toggle aria-label="Toggle theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="btn-linkedin" onclick="shareOnLinkedIn()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <span>Share on LinkedIn</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">
+    <span class="hero-eyebrow-dot"></span>
+    Lenny Rachitsky's Podcast · Curated by <a href="https://www.linkedin.com/in/ayushmanjain/" target="_blank" rel="noopener" style="color:var(--color-accent);text-decoration:none;font-weight:600;">Ayushman Jain</a> for PMs
+  </div>
+  <h1 class="hero-title">
+    Turn <em>Lenny's Podcast</em> insights<br>into your interview stories
+  </h1>
+  <p class="hero-desc">
+    50 frameworks from the world's top PMs — Shreyas Doshi, Brian Chesky, Marty Cagan, and more — distilled into ready-to-use STAR-format story templates for behavioral interviews.
+  </p>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <span class="stat-num">50</span>
+      <span class="stat-label">Insights</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">13</span>
+      <span class="stat-label">Top PM voices</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">9</span>
+      <span class="stat-label">Categories</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">∞</span>
+      <span class="stat-label">Stories you can tell</span>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO USE -->
+<section class="how-section" id="how">
+  <div class="how-inner">
+    <p class="section-label">How it works</p>
+    <h2 class="how-title">Three steps to a compelling interview story</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div class="step-title">Find your insight</div>
+        <p class="step-desc">Browse by category (Frameworks, Strategy, Leadership…) or filter by speaker. Find the framework that matches a situation you've lived.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div class="step-title">Use the AI prompt</div>
+        <p class="step-desc">Hit "Use with AI" on any card. Paste your rough notes into the pre-built prompt and get a polished STAR story back from Claude or ChatGPT.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div class="step-title">Tell your story</div>
+        <p class="step-desc">Use the AI draft as a starting point. Refine the numbers, tighten the narrative, and own it. The framework is the hook — your experience is the proof.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FILTER BAR -->
+<div class="filter-section" id="browse">
+  <div class="filter-inner">
+    <div class="search-bar">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" class="search-input" id="searchInput" placeholder="Search insights, speakers, or topics…" oninput="filterCards()">
+    </div>
+    <div style="display:flex; align-items:center; gap:var(--space-3); flex-wrap:wrap;">
+      <div class="filter-chips" id="filterChips">
+        <button class="filter-chip active" data-filter="all" onclick="setFilter('all', this)">All</button>
+        <button class="filter-chip" data-filter="Product Frameworks" onclick="setFilter('Product Frameworks', this)">Product Frameworks</button>
+        <button class="filter-chip" data-filter="Growth Tactics" onclick="setFilter('Growth Tactics', this)">Growth Tactics</button>
+        <button class="filter-chip" data-filter="Leadership Behaviors" onclick="setFilter('Leadership Behaviors', this)">Leadership</button>
+        <button class="filter-chip" data-filter="Decision-Making" onclick="setFilter('Decision-Making', this)">Decision-Making</button>
+        <button class="filter-chip" data-filter="Communication" onclick="setFilter('Communication', this)">Communication</button>
+        <button class="filter-chip" data-filter="Strategy" onclick="setFilter('Strategy', this)">Strategy</button>
+        <button class="filter-chip" data-filter="Career" onclick="setFilter('Career', this)">Career</button>
+        <button class="filter-chip" data-filter="Customer Research" onclick="setFilter('Customer Research', this)">Customer Research</button>
+        <button class="filter-chip" data-filter="Ops & Execution" onclick="setFilter('Ops & Execution', this)">Ops & Execution</button>
+        <button class="filter-chip" data-filter="Shreyas Doshi" onclick="setFilter('Shreyas Doshi', this)">Shreyas Doshi</button>
+        <button class="filter-chip" data-filter="Brian Chesky" onclick="setFilter('Brian Chesky', this)">Brian Chesky</button>
+        <button class="filter-chip" data-filter="Gokul Rajaram" onclick="setFilter('Gokul Rajaram', this)">Gokul Rajaram</button>
+        <button class="filter-chip" data-filter="Teresa Torres" onclick="setFilter('Teresa Torres', this)">Teresa Torres</button>
+        <button class="filter-chip" data-filter="Annie Duke" onclick="setFilter('Annie Duke', this)">Annie Duke</button>
+        <button class="filter-chip" data-filter="Bob Moesta" onclick="setFilter('Bob Moesta', this)">Bob Moesta</button>
+      </div>
+      <span class="filter-count" id="filterCount">50 insights</span>
+    </div>
+  </div>
+</div>
+
+<!-- INSIGHTS GRID -->
+<section class="insights-section">
+  <div class="insights-inner">
+    <div class="insights-grid" id="insightsGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- STORY BANK CTA BRIDGE -->
+<div style="text-align:center;padding:var(--space-12) var(--space-6) var(--space-6);">
+  <a href="#story-bank" style="display:inline-flex;align-items:center;gap:var(--space-2);font-size:var(--text-sm);font-weight:600;color:var(--color-accent);text-decoration:none;border:1px solid var(--color-accent-subtle);padding:var(--space-3) var(--space-6);border-radius:var(--radius-full);background:var(--color-accent-bg);transition:all var(--transition-interactive);" onmouseover="this.style.background='var(--color-accent-subtle)'" onmouseout="this.style.background='var(--color-accent-bg)'">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+    Ready to build your full story bank? Jump to the AI prompt builder ↓
+  </a>
+</div>
+
+<!-- STORY BANK SECTION — appears AFTER the insight cards, injected by JS anchor -->
+<!-- AI PROMPT GENERATOR (Story Bank) -->
+<section class="prompt-section" id="story-bank">
+  <div class="prompt-inner">
+    <div class="prompt-header">
+      <div>
+        <p class="section-label">Build Your Story Bank</p>
+        <h2 class="prompt-headline">Turn your experience into interview-ready stories</h2>
+        <p style="font-size:var(--text-sm);color:var(--color-text-muted);margin-top:var(--space-3);max-width:560px;line-height:1.7;">Great interviewees have 10–15 versatile stories ready. Use these AI prompts to build yours — one framework at a time, or match all your stories to the best frameworks at once.</p>
+      </div>
+    </div>
+    <div class="prompt-box">
+      <div class="prompt-tabs">
+        <button class="prompt-tab active" onclick="switchTab(this, 'tab-generic')">Framework → Story</button>
+        <button class="prompt-tab" onclick="switchTab(this, 'tab-reverse')">Stories → Best framework ✨</button>
+        <button class="prompt-tab" onclick="switchTab(this, 'tab-specific')">Worked example</button>
+      </div>
+      <div id="tab-generic" class="prompt-content">
+        <pre class="prompt-text"><strong>You already know the framework. Add your story notes below it:</strong>
+
+You are a PM interview coach helping me craft a compelling behavioral story.
+
+Here is the interview framework I want to use as the foundation:
+
+<strong>[PASTE THE STORY TEMPLATE FROM ANY CARD HERE]</strong>
+
+My rough story notes (bullet points are fine):
+<strong>[PASTE YOUR OWN WORK EXPERIENCE NOTES HERE — project name, what happened, what you did, the outcome]</strong>
+
+Please:
+1. Write a 200-250 word STAR-format answer (Situation, Action, Result) using my notes
+2. Make the framework visible in the narrative — reference the specific mental model
+3. Quantify results where possible (ask me if I haven't provided numbers)
+4. End with a "lesson learned" line that shows leadership insight
+5. Keep it conversational — not scripted, not corporate-speak</pre>
+      </div>
+      <div id="tab-reverse" class="prompt-content" style="display:none">
+        <div style="background:var(--color-accent-bg);border:1px solid var(--color-accent-subtle);border-radius:var(--radius-md);padding:var(--space-4);margin-bottom:var(--space-4);">
+          <p style="font-size:var(--text-sm);color:var(--color-text);font-weight:600;margin-bottom:var(--space-2);">For best results: attach the full context file to your AI chat</p>
+          <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.6;margin-bottom:var(--space-3);">Download the file below, then upload it directly into Claude, ChatGPT, or Gemini before pasting this prompt. It contains all 50 framework summaries and story templates in full — giving the AI complete context to make the best match for your stories.</p>
+          <button class="btn-copy" onclick="downloadContextFile()" style="font-size:var(--text-xs);">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download full context file (pm_insights_full_context.txt)
+          </button>
+        </div>
+        <pre class="prompt-text"><strong>Step 1: Upload the context file above to your AI. Step 2: Paste this prompt + your stories:</strong>
+
+You are a senior PM interview coach with access to the full PM Interview Toolkit (50 insights from Lenny's Podcast, attached). I'm going to give you 5-6 rough work stories.
+
+For EACH story:
+1. Read the attached toolkit carefully and identify the SINGLE BEST matching framework — the one whose core insight most directly elevates my story. Consider: does the framework explain WHY I succeeded? Does it give a name to the decision I made? Would mentioning it make the interviewer sit up?
+2. Write the framework name and speaker (e.g. "LNO Framework — Shreyas Doshi").
+3. In 1-2 sentences, explain WHY this framework is the best match for my story specifically.
+4. Rewrite my story as a crisp 180-220 word STAR answer (Situation → Action → Result) that makes the matched framework central to the narrative. Use the exact Story Template from the attached file as your structural foundation. Quantify impact where my notes allow — flag where you need numbers.
+5. End with one "What I now always do" insight line that shows growth.
+
+Keep every story conversational — something a real PM would say in an interview, not a press release. No corporate-speak.
+
+<strong>MY ROUGH STORIES (add yours below — bullet points or paragraphs are both fine):</strong>
+
+Story 1:
+[describe the situation, what you did, what happened — rough notes are fine]
+
+Story 2:
+[your notes]
+
+Story 3:
+[your notes]
+
+Story 4:
+[your notes]
+
+Story 5:
+[your notes]
+
+Story 6 (optional):
+[your notes]</pre>
+      </div>
+      <div id="tab-specific" class="prompt-content" style="display:none">
+        <pre class="prompt-text"><strong>Example — using Shreyas Doshi's Pre-Mortem framework:</strong>
+
+You are a PM interview coach. I want to tell a behavioral story rooted in the Pre-Mortem framework (Tigers, Paper Tigers, Elephants).
+
+Framework summary: Before a project starts, imagine it failed 6 months later. Categorize issues as Tigers (will kill you), Paper Tigers (scary but harmless), or Elephants (big problems everyone avoids).
+
+My rough notes:
+- Led Q3 launch of [feature name]
+- Team was optimistic, I felt uneasy about the integration dependency
+- Ran a pre-mortem in week 1 — surfaced that the API partner hadn't confirmed SLA
+- That was the Elephant — everyone assumed someone else had confirmed it
+- Spent 2 weeks getting alignment before writing any code
+- Launched on time, zero integration issues, 94% activation rate vs 70% target
+
+Please write a 220-word STAR answer that makes the pre-mortem framework central to the story, ends with a "what I now do every launch" insight, and feels authentic, not scripted.</pre>
+      </div>
+      <div class="prompt-footer">
+        <span class="prompt-note">Works with Claude, ChatGPT, Gemini, or any LLM</span>
+        <button class="btn-copy" id="masterCopyBtn" onclick="copyMasterPrompt()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copy prompt
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="modalTitle">Generate your story with AI</h3>
+      <button class="modal-close" onclick="closeModal()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-insight-ref" id="modalInsightRef"></div>
+      <p style="font-size:var(--text-sm);color:var(--color-text-muted);margin-bottom:var(--space-3);font-weight:500;">
+        Paste your rough story notes below the prompt — then copy everything into Claude or ChatGPT:
+      </p>
+      <textarea class="modal-prompt-area" id="modalPromptArea" readonly></textarea>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-primary" id="modalCopyBtn" onclick="copyModalPrompt()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        Copy prompt
+      </button>
+      <button class="btn-secondary" onclick="closeModal()">Close</button>
+      <p class="modal-tip">Then open Claude.ai or ChatGPT, paste, add your notes, and hit send.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-credit">
+      Insights sourced from <a href="https://www.lennysnewsletter.com/podcast" target="_blank" rel="noopener">Lenny's Podcast</a> transcripts shared by Lenny Rachitsky.<br>
+      Curated and templated for the PM community with love by <a href="https://www.linkedin.com/in/ayushmanjain/" target="_blank" rel="noopener">Ayushman Jain</a>. Share freely, give credit.
+    </div>
+    <div class="footer-right">
+      <a href="https://www.linkedin.com/in/ayushmanjain/" target="_blank" rel="noopener">Ayushman Jain</a> · <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ========== DATA ==========
+const INSIGHTS = [
+  {"Category":"Product Frameworks","Insight #":1,"Insight Name":"The Pre-Mortem: Tigers, Paper Tigers & Elephants","Speaker":"Shreyas Doshi","Title/Company":"Ex-PM at Stripe, Twitter, Google, Yahoo","Context":"When launching important projects or initiatives, before things go wrong","Framework Summary":"Before starting a project, imagine it's 6 months later and it failed. List everything that went wrong. Then categorize issues as: Tigers (will kill you - address now), Paper Tigers (scary but harmless - ignore), Elephants (big problems everyone avoids discussing - must surface). This forces teams to confront brutal realities upfront rather than pretending everything will work out.","Key Example":"At Stripe, Shreyas ran pre-mortems regularly before major launches. For one critical payment processing feature, the team initially thought the main risk was technical scalability. During the pre-mortem, someone nervously mentioned that a key partner wasn't actually committed - everyone had assumed someone else got sign-off, but nobody had. This 'elephant in the room' would have killed the launch.","Key Takeaway":"If you do a pre-mortem right, you will not have to do an ugly post-mortem","Story Template":"Situation: Before launching [project], I organized a pre-mortem where the team imagined failure scenarios.\nAction: We identified [X] potential issues, categorized them as Tigers/Paper Tigers/Elephants, and surfaced [elephant issue] that everyone had been avoiding.\nResult: By addressing [key issue] upfront, we [avoided disaster/achieved success metric] and the project launched successfully."},
+  {"Category":"Product Frameworks","Insight #":2,"Insight Name":"The LNO Framework: Impact vs Effort Distribution","Speaker":"Shreyas Doshi","Title/Company":"Ex-PM at Stripe, Twitter, Google, Yahoo","Context":"When prioritizing your backlog or deciding where to spend your time as a PM","Framework Summary":"Divide your product work into three categories: Leverage (high impact, low effort - do these!), Neutral (medium impact/effort - be selective), and Overhead (low impact but necessary - minimize time). Most PMs spend too much time on Overhead and Neutral work. Shreyas recommends 50% Leverage, 30% Neutral, 20% Overhead as target allocation.","Key Example":"At Twitter, Shreyas observed PMs drowning in meetings, dashboards, and process work (Overhead), while high-leverage opportunities sat untouched. One PM spent 3 days building a detailed competitive analysis deck (Neutral at best) when they could have spent that time shipping a small but high-impact feature.","Key Takeaway":"Your career is defined by your Leverage work, not how much Overhead you can handle","Story Template":"Situation: My team was overwhelmed with [Overhead/Neutral work], leaving no time for high-impact projects.\nAction: I introduced the LNO framework, audited our backlog, and ruthlessly cut/delegated [Overhead items] to protect [X hours/week] for Leverage work.\nResult: In [timeframe], we shipped [Leverage project] that drove [impact metric], which became [career highlight]."},
+  {"Category":"Product Frameworks","Insight #":3,"Insight Name":"Three Levels of Product Work: Execution, Impact, Optics","Speaker":"Shreyas Doshi","Title/Company":"Ex-PM at Stripe, Twitter, Google, Yahoo","Context":"When deciding how to spend your time or evaluating your team's work quality","Framework Summary":"Level 1 (Execution): Shipping things on time, running sprints, hitting deadlines - necessary but table stakes. Level 2 (Impact): Actually moving business metrics, solving real user problems - where most PMs stop. Level 3 (Optics): Making your impact visible to leadership and the organization - often overlooked.","Key Example":"Shreyas worked with a PM at Stripe who was brilliant at execution and drove massive impact - shipped features fast, moved metrics significantly. But when promotion time came, leadership passed him over because they couldn't articulate his contributions. The PM had neglected the Optics level entirely.","Key Takeaway":"Impact without optics is just a tree falling in the forest - invest in making your work visible","Story Template":"Situation: I was strong at [Execution/Impact] but weak at [missing level], which limited [team effectiveness/career growth].\nAction: I deliberately invested time in [missing level activities], such as [specific actions].\nResult: This led to [promotion/business outcome/team improvement] and I learned that [insight about balancing all three levels]."},
+  {"Category":"Product Frameworks","Insight #":4,"Insight Name":"The One Roadmap: CEO as Chief Product Officer","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When product teams are fragmented or when the company needs to regain product focus","Framework Summary":"Brian Chesky believes most companies have too many product teams working on too many things simultaneously, leading to mediocrity across the board. His solution: consolidate to ONE company roadmap with 3-5 priorities maximum, treat the CEO as the Chief Product Officer, and say no to everything else ruthlessly.","Key Example":"After COVID nearly killed Airbnb, Chesky returned to basics: cancelled 250+ projects, kept only 5 priorities. The result was their best product year ever. He noticed that Apple under Jobs famously cut 70% of their products to save the company.","Key Takeaway":"The best product teams are relentlessly focused - depth over breadth always wins","Story Template":"Situation: Product teams were [fragmented/misaligned], working on [disconnected initiatives] without clear company-level prioritization.\nAction: I [consolidated roadmaps/increased leadership involvement in product decisions], personally [specific actions] to drive coherence.\nResult: Product quality improved, we shipped [key outcomes], and the organization could clearly articulate [strategic focus]."},
+  {"Category":"Product Frameworks","Insight #":5,"Insight Name":"Product vs Feature Teams: Empowered vs Theater","Speaker":"Marty Cagan","Title/Company":"Author, SVPG","Context":"When evaluating your PM organization or trying to transform from feature factory to product company","Framework Summary":"Most 'product teams' are actually feature teams in disguise - they execute prescribed roadmaps from stakeholders. True product teams are empowered to solve problems, not implement features. Empowered teams have: clear problem to solve, autonomy on solution, accountability for business outcomes.","Key Example":"Marty Cagan observed that most Fortune 500 companies have feature teams but believe they have product teams. The tell: if a PM can't say no to a stakeholder request, they're a feature team. If teams aren't talking to customers weekly, they're a feature team.","Key Takeaway":"It's not about the org chart, it's about whether teams have genuine autonomy and accountability","Story Template":"Situation: Our PMs were acting as [project managers/feature factory coordinators], executing prescribed roadmaps without discovery.\nAction: I transitioned from prescribing output to assigning [problems/outcomes], gave teams autonomy to [talk to customers/experiment], and held them accountable for impact.\nResult: Team engagement increased, we discovered [better solutions], and [key metric] improved by [X%]."},
+  {"Category":"Growth Tactics","Insight #":6,"Insight Name":"Product-Led Growth: The Free Model That Converts","Speaker":"Elena Verna","Title/Company":"Growth advisor (Amplitude, Miro, SurveyMonkey)","Context":"When evaluating go-to-market strategy or deciding between free and paid","Framework Summary":"Product-led growth means the product itself drives acquisition, activation, retention, and expansion - not sales or marketing. The key insight: free is not a business model, it's a distribution strategy. Free users create awareness, generate data, and convert to paid when they hit value limits.","Key Example":"At Miro, Elena helped implement a freemium model where teams could create boards freely but hit limits on collaboration. The free tier created viral loops as people invited colleagues, who then advocated for paid plans. Free-to-paid conversion happened naturally when teams hit collaboration limits.","Key Takeaway":"Free users are your best sales team - design your free tier to create pull, not just awareness","Story Template":"Situation: Our product relied on [traditional sales/marketing-led] growth, which was expensive and slow to scale.\nAction: I designed a [freemium/free trial/PLG] model where [specific free value], creating viral loops through [specific mechanic].\nResult: [X% of paid users] came through the free tier, CAC dropped by [%], and we grew [metric] by [%]."},
+  {"Category":"Growth Tactics","Insight #":7,"Insight Name":"The North Star Framework: One Metric That Matters","Speaker":"Gibson Biddle","Title/Company":"Ex-VP Product, Netflix","Context":"When your team is optimizing for the wrong metrics or lacks strategic focus","Framework Summary":"Every product should have ONE metric that captures the value being created for customers. This is the North Star. Everything else is a lever that moves the North Star or a guardrail that prevents breaking other things. At Netflix, the North Star was 'hours of joy per month per subscriber' - not subscribers, not revenue.","Key Example":"Gibson defined Netflix's North Star as 'joy' because subscribers was a lagging indicator. A subscriber who watches 0 hours is about to churn. By focusing on engagement quality (did you love what you watched?), teams could make real product decisions that drove long-term retention.","Key Takeaway":"The North Star should measure the value customers get, not the value you extract from them","Story Template":"Situation: Our team was optimizing for [wrong metric - typically vanity metric], which wasn't capturing real user value.\nAction: I introduced a North Star metric [specific metric] that measured [actual customer value], with [X] input metrics as levers.\nResult: Teams aligned around [North Star], we stopped [bad behavior], and [retention/engagement metric] improved by [X%]."},
+  {"Category":"Growth Tactics","Insight #":8,"Insight Name":"The Activation Trap: Why Users Don't Come Back","Speaker":"Casey Winters","Title/Company":"CPO, Eventbrite; Ex-Growth, Pinterest/Grubhub","Context":"When user retention is poor despite good acquisition metrics","Framework Summary":"Most products focus on acquisition (getting users in) but fail at activation (getting users to their 'aha moment'). Activation is the moment users first experience the core value of your product. The trap: most PMs measure activation as account creation or first login, not as first value experience.","Key Example":"At Pinterest, Casey realized their activation metric (account creation) was meaningless. Real activation was 'user saves 5+ pins in their first session' - that predicted retention. They redesigned onboarding around getting users to that moment ASAP, cutting steps that didn't lead there. Retention improved dramatically.","Key Takeaway":"Activation isn't when users sign up - it's when they first experience why your product exists","Story Template":"Situation: Our [retention/D30/D90] metrics were poor despite [strong acquisition/signups].\nAction: I redefined activation as [specific value moment], then redesigned [onboarding/first-run experience] to reach that moment in [X steps/minutes].\nResult: Activation rate improved from [X% to Y%], and [retention metric] improved by [Z%], proving users who hit the value moment stayed."},
+  {"Category":"Growth Tactics","Insight #":9,"Insight Name":"Habit Loops: Building Products That Users Return To","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When building consumer products that need daily/weekly engagement","Framework Summary":"Sustainable retention comes from building habit loops: Cue (external/internal trigger) → Routine (your product action) → Reward (variable or fixed). The best products become internal cues themselves - users think of them unprompted. Most PMs focus on external cues (push notifications) instead of building internal ones.","Key Example":"Gokul analyzed why Facebook Ads became sticky for SMBs: the external cue was 'I need customers.' But the real habit formed when merchants started checking their ad dashboard every morning as a routine, driven by the variable reward of new orders/clicks. The dashboard wasn't the product - the daily ritual was.","Key Takeaway":"You've built a habit when users come to your product before you've reminded them to","Story Template":"Situation: Our product had high initial engagement but users dropped off after [timeframe], suggesting we hadn't built a habit.\nAction: I mapped the [cue→routine→reward] loop, identified [weak link], and redesigned [specific feature] to strengthen [variable rewards/internal cues].\nResult: [D30/D90 retention] improved from [X% to Y%] and [DAU/MAU ratio] increased to [Z]."},
+  {"Category":"Decision-Making","Insight #":10,"Insight Name":"Two-Way vs One-Way Doors: Jeff Bezos's Decision Framework","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When prioritizing decisions or allocating leadership attention","Framework Summary":"Jeff Bezos categorizes decisions as one-way doors (irreversible - require deep analysis, broad input) and two-way doors (reversible - can be made quickly, corrected if wrong). Most PMs treat two-way doors like one-way doors, creating decision bottlenecks and over-engineering. The key skill: accurately categorizing decisions and applying the right process to each.","Key Example":"Gokul used this framework at DoorDash to fix their product process. The team was spending weeks in alignment meetings on UI changes (two-way doors) while moving too fast on partnership commitments (one-way doors). Once labeled correctly, two-way door decisions were delegated to ICs; one-way doors got proper diligence.","Key Takeaway":"Most decisions are two-way doors - the courage to be wrong quickly is more valuable than being right slowly","Story Template":"Situation: Our team was [too slow on decisions / moving too fast on irreversible choices] because we treated all decisions equally.\nAction: I introduced the two-way/one-way door framework, [delegated X decisions to ICs], and reserved [senior input/diligence] for truly irreversible choices.\nResult: Decision velocity improved by [X%], we [launched X faster], and we avoided [specific one-way door mistake] through better categorization."},
+  {"Category":"Decision-Making","Insight #":11,"Insight Name":"Resulting: Why Outcomes Are a Bad Judge of Decisions","Speaker":"Annie Duke","Title/Company":"Author, Thinking in Bets; Former poker champion","Context":"When evaluating past product decisions or building a decision-making culture","Framework Summary":"'Resulting' is the cognitive error of judging decisions by their outcomes. A bad decision that had a good outcome is still a bad decision. A good decision that had a bad outcome is still a good decision. PMs who result will repeat bad processes (got lucky) or abandon good processes (got unlucky). The solution: evaluate decisions on information available at the time, not outcomes.","Key Example":"Annie Duke's poker analogy: a player goes all-in with aces (correct decision, 80% win probability). The flop comes and they lose. Resulting would say 'bad decision.' Correct analysis: the decision was sound; the outcome was unlucky. PMs must evaluate their process, not just celebrate wins and mourn losses.","Key Takeaway":"Judge your decisions on process and information, not outcomes - outcomes have too much luck in them","Story Template":"Situation: My team was [demoralized after a failed initiative / over-confident after a win] because we were evaluating decisions by outcomes.\nAction: I introduced [decision journals / pre-decision criteria / pre-mortems] to separate process from outcome, explicitly rating [decision quality vs outcome quality].\nResult: Team made [better decisions / more calculated risks], we [caught a resulting bias that would have led to X], and our decision quality improved as evidenced by [metric]."},
+  {"Category":"Decision-Making","Insight #":12,"Insight Name":"Kill Your Darlings: When to Sunset a Feature","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When your product has accumulated technical debt or too many rarely-used features","Framework Summary":"Most PMs are good at launching features but terrible at killing them. Every feature has a maintenance cost: engineering time, support burden, cognitive load for users. Brian Chesky's rule: if less than [X%] of users use a feature in [timeframe], it's a candidate for removal. Killing features requires more courage than launching them.","Key Example":"After COVID, Airbnb discovered they had features nobody used but that required constant maintenance. Chesky killed Airbnb Experiences Add-ons, Guidebooks, and dozens of other features. The result: faster development speed, simpler user experience, and less engineering maintenance.","Key Takeaway":"Every feature you don't kill is a tax on every future feature you want to build","Story Template":"Situation: Our product had [X features] but users primarily used [Y core ones], creating [complexity/maintenance burden].\nAction: I ran a feature audit, identified [low-usage features] using [usage data/support tickets], and built a case to sunset [specific features].\nResult: We removed [X features], reduced [codebase complexity/support volume] by [%], and improved [core user flow completion] by [%]."},
+  {"Category":"Decision-Making","Insight #":13,"Insight Name":"Speed as a Competitive Advantage: Why Slow Teams Lose","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When your team's execution speed is lagging or you're losing to faster competitors","Framework Summary":"Speed is a feature. The faster you can test, learn, and iterate, the more bets you can take. Most teams are slow not because of complexity but because of: too many approvals, unclear ownership, fear of failure, and consensus culture. Gokul's rule: if a decision takes more than 2 days to make and you're not committing millions, something is broken.","Key Example":"At Facebook Ads, Gokul's team moved faster than Google Ads by having single-threaded ownership (one PM, one eng lead per initiative), pre-approved experiment guardrails, and a 'disagree and commit' culture. They launched 3x more experiments per quarter with the same team size.","Key Takeaway":"Speed isn't about cutting corners - it's about cutting bureaucracy that adds no value","Story Template":"Situation: Our team's [time-to-ship / experiment velocity] was [X weeks/days per feature], falling behind [competitors/internal targets].\nAction: I identified the bottlenecks — [approvals/unclear ownership/risk aversion] — and implemented [specific changes: single-threaded ownership, pre-approved guardrails, async review].\nResult: Our velocity improved from [X to Y releases/experiments per quarter], we [caught up to/surpassed competitor], and team morale improved."},
+  {"Category":"Decision-Making","Insight #":14,"Insight Name":"Disagree and Commit: High-Velocity Team Decisions","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When teams get stuck in endless debate or consensus-seeking slows execution","Framework Summary":"'Disagree and commit' means once a decision is made, everyone commits to executing it fully — even those who disagreed. This doesn't mean suppressing dissent; it means separating the debate phase from the execution phase. Perpetual debate after commitment is corrosive. The PM's job: create space for disagreement before the decision, then enforce commitment after.","Key Example":"At DoorDash, Gokul observed a team spending 6 weeks debating a UI direction. He intervened: called a 2-hour decision meeting, heard all perspectives, made the call, and explicitly asked everyone to 'disagree and commit.' The team shipped in 3 weeks what had been stuck for 6. The dissenters' concerns proved unfounded.","Key Takeaway":"Healthy debate + full commitment is the winning formula; endless debate + half-hearted commitment is how products die","Story Template":"Situation: Our team was [stuck in debate / executing half-heartedly] on [decision], causing [delays/quality issues].\nAction: I structured a clear [decision-making process / DACI framework], heard all dissenting views, made the call at [meeting/date], and explicitly asked the team to disagree and commit.\nResult: We shipped [X] in [timeframe], [dissenter's concerns were addressed/proved minor], and we established a [faster decision culture]."},
+  {"Category":"Communication","Insight #":15,"Insight Name":"The Pyramid Principle: Lead with Your Conclusion","Speaker":"Shreyas Doshi","Title/Company":"Ex-PM at Stripe, Twitter, Google, Yahoo","Context":"When writing product specs, presenting to leadership, or communicating with executives","Framework Summary":"Most PMs communicate like detectives — they share all their evidence, analysis, and reasoning, then conclude at the end. Executives hate this. The Pyramid Principle (from Minto): lead with your conclusion, then support it with 3 key arguments, each supported by evidence. BLUF: Bottom Line Up Front.","Key Example":"Shreyas retrained his team at Stripe to rewrite all leadership communications using BLUF. A spec that started with 'We analyzed X customers, reviewed Y data, considered Z alternatives...' became 'We recommend launching Feature X in Q3 because: 1) $50M revenue opportunity, 2) closes competitive gap, 3) builds on existing infrastructure. Here's the evidence...' Leadership engagement improved dramatically.","Key Takeaway":"Lead with your recommendation, not your homework - executives pay you to have a point of view","Story Template":"Situation: My [specs/presentations/updates] were getting [ignored/requested revisions] because I was [burying the conclusion/over-explaining].\nAction: I restructured my communications using [Pyramid Principle/BLUF], leading with [recommendation], supported by [3 key points], with evidence available for drill-down.\nResult: [Stakeholder engagement/approval speed] improved, [executive sponsor] gave [positive feedback], and I got [promotion/better outcomes] from clearer communication."},
+  {"Category":"Communication","Insight #":16,"Insight Name":"Influence Without Authority: How PMs Actually Get Things Done","Speaker":"Julie Zhuo","Title/Company":"Ex-VP Design, Facebook; Author The Making of a Manager","Context":"When you need to align cross-functional teams who don't report to you","Framework Summary":"PMs have no formal authority - engineering, design, data, legal, marketing don't work for you. Yet you're responsible for outcomes. Julie Zhuo's framework: influence comes from credibility (do you know your stuff?), trust (do people believe you care about them?), and vision (do people want to go where you're pointing?). Build all three, and you never need authority.","Key Example":"Julie observed at Facebook that the most effective PMs were never the ones using hierarchical pressure ('I'm the PM, this is the priority'). They were the ones who had done deep customer research, could cite specific user pain points, had built relationships with engineers, and could paint a vivid picture of the product future. Engineering chose to prioritize their work.","Key Takeaway":"Authority is borrowed; influence is earned. PMs live and die by the latter.","Story Template":"Situation: I needed to [align/influence] [cross-functional team/stakeholder] on [initiative] without formal authority.\nAction: I built influence through [demonstrating customer knowledge/building trust through 1:1s/painting compelling vision] specifically by [concrete actions].\nResult: [Team/stakeholder] aligned on [outcome], we shipped [initiative], and I learned that [insight about influence] which I now apply to [ongoing situation]."},
+  {"Category":"Communication","Insight #":17,"Insight Name":"Writing as a Superpower: Why the Best PMs Write","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When evaluating PM quality or developing your own communication skills","Framework Summary":"Brian Chesky believes writing is the highest-leverage PM skill. Writing forces clarity of thought. A PM who can't write a clear 1-pager probably doesn't have a clear strategy. Airbnb runs on written communication: 6-page memos for major decisions, written narratives for product reviews, written feedback over verbal.","Key Example":"When Chesky returned to run product after COVID, he instituted a 'no slides' policy for product reviews. Everything had to be written in narrative form. The results: teams thought more carefully before presenting, conversations were richer, and bad ideas couldn't hide behind beautiful slides.","Key Takeaway":"If you can't write it clearly, you don't understand it clearly - writing is thinking made visible","Story Template":"Situation: Our team was [communicating poorly/making unclear decisions] through [slides/verbal updates] that hid [unclear thinking/weak strategy].\nAction: I shifted to [written documentation/decision memos/6-pager format], requiring [specific stakeholders] to [read/comment asynchronously] before meetings.\nResult: Decision quality improved, meetings became [shorter/more focused], and [stakeholder feedback] specifically cited [clarity/alignment improvements]."},
+  {"Category":"Communication","Insight #":18,"Insight Name":"The Art of Storytelling in Product Reviews","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When presenting product strategy to leadership or getting buy-in for a new initiative","Framework Summary":"Product reviews aren't status updates — they're persuasion opportunities. Chesky believes the best product reviews tell a story: here's the world as it is, here's the user's problem, here's our solution, here's the evidence it works, here's what we need next. Facts without narrative don't move people.","Key Example":"Airbnb's product team was struggling to get resources for their Experiences product. Instead of showing data, the PM told the story of a single host in Mexico City who had gone from unemployed to supporting her family through hosting cooking classes. Then backed it with data. The resource request was approved immediately.","Key Takeaway":"Data gives you credibility; story gives you permission. You need both.","Story Template":"Situation: I needed [executive buy-in/resources/approval] for [initiative], but data alone wasn't moving [decision-maker].\nAction: I restructured my pitch as a narrative: [user problem story] → [our insight] → [solution] → [evidence] → [ask], using [specific customer story] to make the data human.\nResult: [Decision-maker] approved [ask], and I was told [specific positive feedback about the presentation]."},
+  {"Category":"Strategy","Insight #":19,"Insight Name":"7 Powers: Building Sustainable Competitive Advantage","Speaker":"Hamilton Helmer","Title/Company":"Author, 7 Powers","Context":"When evaluating your product's defensibility or making strategic investments","Framework Summary":"Hamilton Helmer's 7 Powers framework identifies the only sustainable competitive advantages: 1) Scale Economies 2) Network Effects 3) Counter-Positioning 4) Switching Costs 5) Branding 6) Cornered Resource 7) Process Power. Most products rely on 1-2. The question isn't 'are we winning?' but 'which Power are we building?'","Key Example":"Netflix has Network Effects (content recommendations get better with more users), Scale Economies (fixed content costs spread over more subscribers), and Branding. HBO has Branding and Cornered Resources (exclusive content). When Netflix invested in original content, they were building Cornered Resources to complement their existing powers.","Key Takeaway":"Build products around a Power, not just a feature — features can be copied, Powers cannot","Story Template":"Situation: Our product was [growing/successful] but vulnerable to [competitive threats] because we hadn't built sustainable competitive advantages.\nAction: I applied [7 Powers/competitive moat analysis] and identified [Network Effects/Switching Costs/other Power] as our best defensive opportunity, then prioritized [specific initiatives] to build it.\nResult: We [deepened retention/raised switching costs/built network effects] by [X], making our product defensibly better against [competitor]."},
+  {"Category":"Strategy","Insight #":20,"Insight Name":"Jobs To Be Done: What Users Actually Hire Your Product For","Speaker":"Bob Moesta","Title/Company":"Co-creator of Jobs To Be Done framework","Context":"When doing customer research or trying to understand why users churn","Framework Summary":"Bob Moesta's JTBD theory: people don't buy products — they hire them to do a job. The same product can be hired for very different jobs by different users. Understanding the job reveals the real competition (not just direct competitors). Key insight: the biggest competitor is often 'do nothing' or 'old way.'","Key Example":"Bob studied why people bought milkshakes. They found morning commuters hired milkshakes to 'keep them company and stave off hunger until 10am.' The competition wasn't other milkshakes — it was bananas (too messy), bagels (too boring), or nothing. This changed how they marketed milkshakes entirely.","Key Takeaway":"You don't compete with competitors - you compete with the job your customer was doing before you existed","Story Template":"Situation: We had [high churn/low conversion] and couldn't understand why — our product seemed good.\nAction: I conducted [JTBD interviews / switch interviews] asking [what users hired us to do / what they fired us for], focusing on the [circumstances, not the product].\nResult: We discovered users were hiring us for [unexpected job] and our real competition was [unexpected competitor]. I redesigned [specific feature/messaging] around the real job, and [conversion/retention] improved by [X%]."},
+  {"Category":"Strategy","Insight #":21,"Insight Name":"The Customer Forces Framework: Why People Change","Speaker":"Bob Moesta","Title/Company":"Co-creator of Jobs To Be Done framework","Context":"When product marketing is weak or conversion rates are low","Framework Summary":"Bob Moesta's Customer Forces: Push (pain of current situation pushing them away), Pull (attraction of new solution), Anxiety (fear of switching), and Habit (comfort of current way). To convert users: amplify Push + Pull, reduce Anxiety + Habit. Most products only work on Pull (making their product look better) while ignoring the other three forces.","Key Example":"Bob analyzed low conversion for a B2B software product. Push was high (users hated legacy software). Pull was high (demo impressed). But Anxiety was massive — IT teams were terrified of migration complexity. Habit was also high — users had built Excel workarounds for 5 years. Solution: add migration concierge service and show IT success stories. Conversion tripled.","Key Takeaway":"The gap between 'I want this' and 'I bought this' is always anxiety and habit — remove those barriers","Story Template":"Situation: Our product had strong [demo ratings/trial signups] but [low conversion/high churn at [stage]].\nAction: I mapped the four Customer Forces for our users: Push [X], Pull [Y], Anxiety [Z], Habit [W], and identified [Anxiety/Habit] as the conversion killer.\nResult: By [reducing Anxiety through X / reducing Habit through Y], conversion improved from [A%] to [B%]."},
+  {"Category":"Strategy","Insight #":22,"Insight Name":"Platform vs Product: Choosing the Right Strategy","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When deciding between building a platform or staying product-focused","Framework Summary":"Product strategy: build specific solutions for specific customer problems. Platform strategy: build infrastructure that others build on top of. Most companies start as products and earn the right to become platforms. The mistake: going platform too early (before you have the flywheel) or too late (after competitors have locked in developers).","Key Example":"Facebook Ads became a platform (ad tech APIs, third-party bidders, agency tools) only after proving they had the inventory (users) and targeting capabilities (product). Trying to build the platform first, before the ad product worked, would have failed — developers build on platforms that have proven demand.","Key Takeaway":"Earn the right to become a platform by first being an indispensable product","Story Template":"Situation: We were debating whether to [build platform capabilities/APIs/developer ecosystem] vs. deepening our core product.\nAction: I evaluated our [developer demand signals/product-market fit/flywheel strength] and made the case for [product-first / platform readiness], using [specific evidence].\nResult: We [built/delayed] platform strategy, which led to [ecosystem growth/product depth improvement], and I learned that [insight about platform vs product timing]."},
+  {"Category":"Strategy","Insight #":23,"Insight Name":"Sequencing Markets: The Order of Entry Matters","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When expanding to new markets or customer segments","Framework Summary":"Market entry order creates compounding advantages. The right sequence: start in a small market where you can win 100%, build the reputation and case studies, then use that beachhead to enter adjacent markets. Wrong sequence: try to win everywhere simultaneously, win nowhere. Classic example: Facebook's college campus → universities → everyone sequencing.","Key Example":"DoorDash started in Palo Alto (small, dense, tech-savvy). Won 80% market share there before expanding to San Francisco, then other cities. Each city had better unit economics than the last because the playbook was refined. Competitors tried to launch everywhere at once and burned capital without building repeatable systems.","Key Takeaway":"Win small before winning big - the sequence is as important as the destination","Story Template":"Situation: We were trying to [launch in multiple markets/segments simultaneously], spreading resources thin and winning nowhere.\nAction: I proposed a beachhead strategy, selecting [specific market/segment] based on [criteria], winning there first, then using [case studies/playbook] to expand.\nResult: We achieved [dominant position in beachhead], then expanded to [X markets] with [better economics/faster speed], reaching [larger goal] in [timeframe]."},
+  {"Category":"Leadership Behaviors","Insight #":24,"Insight Name":"Radical Candor: Caring Personally + Challenging Directly","Speaker":"Kim Scott","Title/Company":"Author, Radical Candor; Ex-Google","Context":"When giving feedback or building a feedback culture on your team","Framework Summary":"Kim Scott's Radical Candor: the intersection of Caring Personally (you genuinely care about the person's growth) and Challenging Directly (you give honest feedback, not softened). The failure modes: Ruinous Empathy (care but don't challenge - useless feedback), Obnoxious Aggression (challenge without caring - harmful), Manipulative Insincerity (neither - politics).","Key Example":"Kim worked with a Google manager who was ruinously empathetic — always saying everything was 'fine' to avoid conflict. The result: a team member developed a serious performance problem that exploded at review time. If the manager had given direct feedback at week 2, the outcome would have been very different.","Key Takeaway":"The kindest thing you can do for someone is give them honest feedback — withholding it is a disservice","Story Template":"Situation: I had to give [difficult/sensitive] feedback to [team member/stakeholder] about [specific behavior/performance issue].\nAction: I applied Radical Candor — [specific caring action] followed by [specific direct feedback], using [SBI: Situation/Behavior/Impact] to ground the conversation.\nResult: [Person responded with X], [performance/relationship improved], and I learned that [insight about honest feedback]."},
+  {"Category":"Leadership Behaviors","Insight #":25,"Insight Name":"The Manager as Multiplier: 1:1 Culture","Speaker":"Julie Zhuo","Title/Company":"Ex-VP Design, Facebook; Author The Making of a Manager","Context":"When managing a team or transitioning from IC to manager","Framework Summary":"Julie Zhuo's framework: a manager's job is to get great outcomes through other people, not to be the best individual contributor in the room. The multiplier mindset: your leverage is your team's growth, not your own work. 1:1s are the highest-leverage management tool — not status updates, but growth conversations: what's working? what's hard? what do you want to learn?","Key Example":"Julie struggled early as a manager because she kept trying to do the design work herself. When she shifted to coaching others through the design process, she realized one good 30-minute 1:1 where she helped someone see a problem differently was worth more than 3 hours of her own design work.","Key Takeaway":"The best managers make everyone around them better - your impact is measured by your team's output, not yours","Story Template":"Situation: I was transitioning to [management/senior PM leadership] and struggling to [let go of IC work / scale my impact].\nAction: I restructured my [time/1:1s/team processes] to act as a multiplier — [specific changes: 1:1 structure, delegation, coaching], and explicitly measured myself by [team outcomes, not personal output].\nResult: My team's [output/quality/growth] improved by [X], [specific team member] achieved [milestone], and I [freed capacity for / developed skills in] strategic work."},
+  {"Category":"Leadership Behaviors","Insight #":26,"Insight Name":"Recruiting as a PM Core Competency","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When building or scaling a product team","Framework Summary":"Gokul Rajaram believes recruiting is the highest-ROI activity a PM leader can do — higher than product strategy, higher than execution. One A+ engineer is worth 3-5 average engineers. Yet most PMs treat recruiting as an HR function rather than a core responsibility. Gokul's rule: spend 20-30% of your time on recruiting when building a team.","Key Example":"At Facebook Ads, Gokul spent an entire quarter where 30% of his time went to recruiting. He personally sourced 5 engineers and closed 3. Those 3 engineers built a new ad targeting system that generated $400M in additional revenue. No product strategy work in that quarter came close to that ROI.","Key Takeaway":"Your best product decision is often a hiring decision — treat recruiting like the multiplier it is","Story Template":"Situation: My team was [under-staffed/under-skilled] for [upcoming challenge], and we had open roles sitting unfilled for [X months].\nAction: I treated recruiting as a [product/strategic] priority: [spent X hours/week], personally sourced [Y candidates], rewrote [job description], and [created referral pipeline].\nResult: We hired [X A+ people] in [timeframe], reduced time-to-fill from [X to Y weeks], and [specific hires drove specific outcomes]."},
+  {"Category":"Leadership Behaviors","Insight #":27,"Insight Name":"Obsessive Customer Focus: Staying Close to the User","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When leadership has lost touch with actual user experience","Framework Summary":"Brian Chesky personally reads customer support emails, does mystery guest stays on Airbnb, and interviews hosts monthly. His belief: you cannot lead a customer experience company if you aren't a customer experience company internally. Most PMs read dashboards; the best PMs live the user experience.","Key Example":"Chesky discovered a major Airbnb product flaw — hosts were getting inadequate support during difficult situations — by personally messaging hosts who had left bad reviews. He found the product team was optimizing for support ticket resolution time instead of host satisfaction. A complete rethink of host support followed.","Key Takeaway":"The map is not the territory — get out of the dashboard and into the actual user experience","Story Template":"Situation: Our product metrics looked [strong/acceptable] but we had a nagging sense that [user experience wasn't matching the data].\nAction: I got close to users through [weekly user calls/support ticket reading/dogfooding/mystery shopping], specifically [what I did], and discovered [unexpected insight].\nResult: This insight led to [product change], which [impacted specific metric], and I now [build user contact into my regular routine] to prevent [problem from recurring]."},
+  {"Category":"Leadership Behaviors","Insight #":28,"Insight Name":"The PM as Mini-CEO: Strategic Leadership Without Authority","Speaker":"Marty Cagan","Title/Company":"Author, SVPG","Context":"When defining the PM role on your team or developing product leadership skills","Framework Summary":"Marty Cagan's position: the product manager is the CEO of the product. This means: full ownership of outcomes (not just shipping features), deep customer knowledge (not just user stories), strategic thinking (not just backlog management), and organizational leadership (not just team facilitation). Most PMs operate as project managers; the goal is strategic product leadership.","Key Example":"Marty observed that the difference between a PM3 and a PM5 at most companies is whether they operate like a project manager (organizing execution) or a product CEO (owning outcomes, setting strategy, advocating externally, developing the team). The jump requires leaving the comfort of known processes.","Key Takeaway":"A PM who executes what they're told is a project manager; a PM who owns outcomes is a product leader","Story Template":"Situation: I was operating as [executor/project manager], [describing limiting behavior], which capped my influence and impact.\nAction: I shifted to CEO-of-product mindset: [owned customer research/set product strategy/influenced beyond my team/held team accountable for outcomes] specifically through [actions].\nResult: I [achieved outcome/got promoted/transformed team culture], and the shift from [PM-as-executor to PM-as-owner] allowed [specific impact]."},
+  {"Category":"Customer Research","Insight #":29,"Insight Name":"Continuous Discovery: Interviewing Users Every Week","Speaker":"Teresa Torres","Title/Company":"Author, Continuous Discovery Habits","Context":"When customer research feels like a quarterly project rather than a regular habit","Framework Summary":"Teresa Torres advocates for product teams talking to at least one customer every week — not as a research project but as a continuous habit. The insight: product intuition is perishable. The more time between customer conversations, the more assumptions replace evidence. The habit: 30-minute weekly customer interviews, scheduled standing appointments.","Key Example":"Teresa worked with a B2B SaaS team that did quarterly user research. They'd spend 3 months building features based on assumptions, then discover in research that they'd built the wrong thing. She moved them to weekly interviews. Within 3 months, they were building things users loved because they were catching wrong assumptions early, not late.","Key Takeaway":"Customer research isn't a phase - it's a heartbeat. If you can't hear it, the product is in trouble.","Story Template":"Situation: Our team made product decisions based on [analytics/assumptions/quarterly research], often discovering misalignment [too late in the build cycle].\nAction: I implemented [weekly customer interviews / continuous discovery] as a team habit, [specific setup: recruiting process, 30-min cadence, insight sharing], making it non-negotiable.\nResult: We caught [specific wrong assumption] in week [X] that would have cost [time/money]. Decision quality improved and [specific metric] benefited from faster feedback loops."},
+  {"Category":"Customer Research","Insight #":30,"Insight Name":"The Opportunity Solution Tree: Structuring Discovery","Speaker":"Teresa Torres","Title/Company":"Author, Continuous Discovery Habits","Context":"When you have too many ideas and too little focus in your discovery process","Framework Summary":"Teresa Torres's Opportunity Solution Tree: start with a desired outcome (business metric), identify opportunities (unmet needs, pain points) that would move that outcome, then generate solutions for those opportunities, and create experiments to test solutions. The tree structure prevents jumping from problem to solution without validation.","Key Example":"A payments product team had 50 feature ideas but no framework for choosing. Using the OST: desired outcome = increase activation rate. Opportunities identified through research: 3 key friction points in onboarding. Solutions mapped to each opportunity. Experiments ran in order of estimated impact. The team shipped 3 focused improvements that moved activation by 23%.","Key Takeaway":"The best product decisions happen when you have a clear line from outcome → opportunity → solution → experiment","Story Template":"Situation: Our team had [too many ideas/unfocused discovery], making it hard to choose what to build with confidence.\nAction: I implemented the Opportunity Solution Tree: defined outcome [specific metric], identified [X opportunities] through research, mapped solutions to opportunities, and ran [experiments] in priority order.\nResult: We reduced [idea noise/wasted builds], shipped [X focused improvements], and moved [target metric] by [Y%] in [timeframe]."},
+  {"Category":"Customer Research","Insight #":31,"Insight Name":"Switch Interviews: Understanding Why Users Leave","Speaker":"Bob Moesta","Title/Company":"Co-creator of Jobs To Be Done framework","Context":"When churn is high or you don't understand why users leave","Framework Summary":"Switch interviews: talk to users who recently switched FROM your product or to it. The switch moment is when the Customer Forces are most visible — what pushed them away, what pulled them to the alternative, what anxieties did they have about switching, and what habits had to change. Most companies interview happy users; switch interviews reveal what actually matters.","Key Example":"Bob ran switch interviews for a SaaS tool with high 90-day churn. Happy users (NPS 9-10) gave useless feedback. Users who had cancelled revealed a pattern: they cancelled when a new hire joined and found the tool confusing. The 'job' they hired it for was individual productivity; the new hire needed collaborative features. A $500K onboarding redesign stopped the churn.","Key Takeaway":"Your churned users know your product's real problem better than your happiest users","Story Template":"Situation: Our [churn/conversion] metrics were poor and we couldn't understand why — satisfied users gave positive feedback.\nAction: I conducted [switch interviews] with [X users who had churned/switched], asking about the [moment of switch, not features], uncovering [unexpected insight].\nResult: We discovered [root cause], redesigned [specific feature/flow], and [churn/conversion] improved from [X to Y%]. The switch interview insight became [central to our product strategy]."},
+  {"Category":"Customer Research","Insight #":32,"Insight Name":"The Demand-Side Sales Lens","Speaker":"Bob Moesta","Title/Company":"Co-creator of Jobs To Be Done framework","Context":"When sales or conversion is poor despite a good product","Framework Summary":"Bob Moesta reframes sales from supply-side (here's our product, here are its features) to demand-side (here's the struggle you're having, here's the progress you want to make, here's how we help). Demand-side selling: listen for the struggle, reflect it back, show how your product addresses it, and let the customer feel the pull — not the push.","Key Example":"Bob trained a B2B sales team from a product-first pitch ('we have X,Y,Z features') to a struggle-first pitch ('it sounds like you're dealing with [problem]. How long has that been a struggle? What have you tried?'). Closed rates improved by 40% because prospects felt heard before being sold to.","Key Takeaway":"Sell the progress, not the product — people buy outcomes, not features","Story Template":"Situation: Our [sales/conversion] process led with [product features/demos] and struggled to convert [lead type].\nAction: I redesigned the [pitch/onboarding/messaging] around [customer struggle/desired outcome], using JTBD language to [mirror their language, focus on progress, not product].\nResult: [Conversion/closed rate] improved from [X% to Y%], and [customers reported feeling X], leading to [better retention/expansion revenue]."},
+  {"Category":"Customer Research","Insight #":33,"Insight Name":"Outcome-Based Roadmaps: Measure Problems, Not Features","Speaker":"Teresa Torres","Title/Company":"Author, Continuous Discovery Habits","Context":"When your roadmap is a feature list with no clear connection to business outcomes","Framework Summary":"Teresa Torres argues that feature-based roadmaps create feature factories. Outcome-based roadmaps define what customer behavior change you want to create, and leave the 'how' to the team. This shifts conversations from 'did we ship X' to 'did we change behavior Y.' Requires trusting teams to discover solutions, not prescribing them.","Key Example":"A team switched from a feature roadmap ('launch in-app messaging by Q3') to an outcome roadmap ('increase week-2 user retention by 15% through improved onboarding communication'). The PM stopped specifying in-app messaging as the solution. Teams experimented with email, push notifications, and in-app — and found email drove the most retention improvement. The outcome was achieved with a different solution than originally planned.","Key Takeaway":"Your roadmap should describe the world you want to create, not the features you'll build to get there","Story Template":"Situation: Our roadmap was a [feature list/delivery schedule] that teams executed without questioning whether it would [drive outcomes].\nAction: I transitioned the roadmap to outcome-based format: [specific outcome + metric + timeframe], giving teams autonomy to [discover solutions through experiments].\nResult: Teams discovered [unexpected solutions], shipped [more impactful work], and [target outcome metric] moved by [X%], validating the shift from [features to outcomes]."},
+  {"Category":"Ops & Execution","Insight #":34,"Insight Name":"Working Backwards: Amazon's Narrative Planning","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When starting a new product initiative or major feature","Framework Summary":"Amazon's Working Backwards process: before writing a line of code, write the press release as if the product is already launched successfully. Then write the FAQ that answers every tough question. This forces clarity on the value proposition, customer problem, and success definition before any resources are committed. If you can't write the press release, you're not ready to build.","Key Example":"Chesky adapted this for Airbnb: before any major initiative, his teams write a 'customer letter' describing the experience from the guest's perspective in the future tense. One team tried to write the letter for a proposed feature and kept struggling with it — the customer benefits were unclear. The project was killed. Saved months of engineering time.","Key Takeaway":"If you can't describe the customer experience clearly before building, you won't be able to achieve it after building","Story Template":"Situation: My team was about to start building [initiative] without clear alignment on what success looked like for [the customer].\nAction: I used the Working Backwards approach: wrote [press release/customer letter/future narrative] describing the experience we wanted to create, forcing the team to answer [hard questions] before starting.\nResult: We [caught fundamental misalignment/killed a bad idea/refined the concept], which saved [X weeks/resources], and launched [better version of] the product that achieved [outcome]."},
+  {"Category":"Ops & Execution","Insight #":35,"Insight Name":"The Sprint Review That Actually Works","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When sprint reviews feel like status updates rather than learning moments","Framework Summary":"Most sprint reviews are demo theater — teams show what they built, everyone applauds, and nothing changes. A real sprint review: what did we learn about user behavior? what experiments failed and what does that tell us? what should we stop doing? Gokul's format: 30 minutes max, half the time on learning (not demos), decisions made in the room.","Key Example":"At Facebook Ads, Gokul transformed sprint reviews from 90-minute demos to 45-minute learning sessions. The structure: 5 min – what we shipped, 20 min – what we learned (with data), 15 min – what we're changing and why, 5 min – next sprint focus. Team members dreaded old-style reviews; they looked forward to the new ones.","Key Takeaway":"Sprint reviews are learning ceremonies, not shipping ceremonies — optimize for insight, not demonstration","Story Template":"Situation: Our sprint reviews were [status updates/demo theater], not driving [learning or decision-making].\nAction: I restructured reviews to focus on [learning/data insights/what failed and why], spending [X% of time] on insights, not demos.\nResult: The team [made faster pivots/caught X problems early], and [product quality/velocity] improved. I learned that [insight about connecting execution to learning]."},
+  {"Category":"Ops & Execution","Insight #":36,"Insight Name":"OKRs That Actually Drive Focus (vs. OKRs as Theater)","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When OKR processes produce alignment theater instead of real focus","Framework Summary":"Most OKR processes are accountability theater — teams write 5-10 objectives, check in quarterly, grade themselves 0.7, repeat. Real OKRs: 1-3 objectives maximum, owned by real decision-makers (not a spreadsheet), reviewed weekly, and used to actually say no to things. Chesky's test: if your OKR process doesn't result in killing work, it's not working.","Key Example":"Airbnb reset their OKRs post-COVID to just 3 company objectives. Every team's work either clearly connected to one of the 3 or it was cut. The resulting focus — projects dropped from hundreds to dozens — was credited with Airbnb's successful IPO and product recovery.","Key Takeaway":"OKRs are only valuable if they're used to say no. If everything fits into your OKRs, your OKRs are too broad.","Story Template":"Situation: Our OKR process produced [too many objectives/checkbox compliance] without [genuine focus or difficult tradeoffs].\nAction: I reduced objectives to [X], personally reviewed each team's work against OKRs in [weekly/biweekly] check-ins, and explicitly [killed/redirected] work that didn't connect.\nResult: We shipped [fewer but higher-impact projects], [metric] improved by [X%], and the team reported [greater clarity/less context-switching]."},
+  {"Category":"Career","Insight #":37,"Insight Name":"The Senior PM Threshold: Strategic vs Tactical Work","Speaker":"Shreyas Doshi","Title/Company":"Ex-PM at Stripe, Twitter, Google, Yahoo","Context":"When preparing for promotion to senior PM or above","Framework Summary":"The difference between PM and Senior PM isn't years of experience — it's the level of problems you can own. A PM solves defined problems. A Senior PM defines which problems to solve and builds the organizational capability to solve them. The threshold: can you define a strategy, align others to it, and drive outcomes without being told what to do?","Key Example":"Shreyas coached dozens of PMs through the PM-to-Senior-PM transition. The consistent blocker: PMs who executed brilliantly but waited to be told which problems to work on. The jump required proactively identifying an important unsolved problem, building a case for why it mattered, and taking ownership without permission.","Key Takeaway":"Senior PMs don't wait for problems to be assigned — they find the important problems and claim them","Story Template":"Situation: I was [strong executor/good PM] but struggling to [get promoted/break through to Senior level] because I was [waiting for problems to be defined].\nAction: I proactively identified [unmapped opportunity/critical unsolved problem], built a [business case/strategy brief], aligned [stakeholders], and drove [initiative] to [outcome] without being explicitly asked.\nResult: I [got promoted/expanded scope/gained recognition], and this experience showed me that [insight about ownership and career growth]."},
+  {"Category":"Career","Insight #":38,"Insight Name":"Building Your PM Brand Through Content","Speaker":"Elena Verna","Title/Company":"Growth advisor (Amplitude, Miro, SurveyMonkey)","Context":"When trying to increase your visibility or influence in the PM community","Framework Summary":"Elena Verna built her career by writing publicly about growth strategy — LinkedIn posts, Substack newsletters, podcast appearances. Her insight: PMs who share their frameworks publicly attract opportunities instead of chasing them. The content that works: specific, counterintuitive takes on your area of expertise. Not general career advice, but specific product/growth insights from real experience.","Key Example":"Elena wrote a LinkedIn post arguing that 'free trials are often worse than freemium for B2B SaaS' based on her Miro experience. It went viral in the product community. She received 3 advisory board invitations and a CPO opportunity in the following month. The post was 600 words of specific, opinionated analysis.","Key Takeaway":"Share your frameworks publicly and opportunities will find you — the PM community rewards generosity with expertise","Story Template":"Situation: I had [valuable expertise/frameworks] from [my work at X] that I was keeping private, limiting my [visibility/career options].\nAction: I committed to [sharing insights publicly via LinkedIn/blog/community], posting [X times/week] on [specific topics], focusing on [specific + opinionated takes] rather than general advice.\nResult: I [gained X followers/received Y opportunities/was invited to Z], and my [public work led to] [specific career outcome]."},
+  {"Category":"Career","Insight #":39,"Insight Name":"The Career Ladder Lie: Vertical vs Horizontal Growth","Speaker":"Shreyas Doshi","Title/Company":"Ex-PM at Stripe, Twitter, Google, Yahoo","Context":"When thinking about career development or helping reports grow","Framework Summary":"Most PMs optimize for title progression (PM → Senior PM → Principal → Director). Shreyas argues this is often the wrong optimization. Horizontal growth — expanding expertise across product domains, company stages, customer types — often creates more career value than vertical growth within one company. The PM who has done B2C and B2B, early-stage and scale, consumer and enterprise is rare and valuable.","Key Example":"Shreyas observed that the most sought-after CPO candidates in his network weren't always the ones who climbed the fastest at one company — they were the ones who had done consumer at a large company, B2B at a startup, and platform work somewhere. The horizontal breadth gave them pattern recognition that pure vertical climbers lacked.","Key Takeaway":"Optimize for learning scope, not title progression — titles follow expertise, not the other way around","Story Template":"Situation: I was [focused on promotion/vertical climb at X company], missing opportunities to [build breadth/new capabilities].\nAction: I deliberately chose [role/project/company] that gave me [new domain/company stage/customer type] experience, even though it meant [taking a step back/lateral move].\nResult: This breadth [opened unexpected opportunities/gave me unique perspective], and I'm now [more valuable/better positioned] for [target role/career goal] than vertical progression would have enabled."},
+  {"Category":"Career","Insight #":40,"Insight Name":"Working With Engineers: How the Best PMs Build Trust","Speaker":"Gokul Rajaram","Title/Company":"Ex-Product Lead, Facebook Ads; DoorDash board","Context":"When your relationship with engineering is adversarial or transactional","Framework Summary":"Gokul's framework for engineering relationships: PMs should be able to read code (not write production code, but read it), understand system constraints, never promise to engineers what you can't control (executive timelines, sales commitments), and advocate for engineering quality (not just features) in leadership forums. The best PM-engineering relationships feel like co-founders, not customer-vendor.","Key Example":"At Facebook Ads, Gokul spent 3 months early in his tenure reading code every morning with a senior engineer to understand the ad serving system. He never wrote production code, but this knowledge let him ask better questions, understand real constraints, and build massive engineering trust. His teams would work late voluntarily because they believed in his technical judgment.","Key Takeaway":"PMs who understand engineering at the system level earn a different level of trust than those who treat it as a black box","Story Template":"Situation: My relationship with engineering was [transactional/adversarial], with [friction on timelines/estimates/technical decisions].\nAction: I invested in [technical credibility] by [reading code/spending time with engineers/advocating for tech debt in leadership], specifically [concrete actions].\nResult: Engineering trust improved — [engineers brought me into architecture discussions / team voluntarily prioritized my projects / partner engineers described relationship as X], leading to [better outcomes]."},
+  {"Category":"Career","Insight #":41,"Insight Name":"The Art of Knowing When to Leave","Speaker":"Annie Duke","Title/Company":"Author, Thinking in Bets; Former poker champion","Context":"When evaluating whether to stay or leave a role, company, or project","Framework Summary":"Annie Duke's framework: staying in a bad situation because you've already invested time is the Sunk Cost Fallacy. The only relevant question: 'If I were starting from scratch today, knowing what I know, would I take this role?' If no, you're trapped by sunk costs. The corollary: leaving a winning situation prematurely because of short-term discomfort is also a mistake — the decision should be based on expected future value, not current pain.","Key Example":"Annie analyzes career decisions like poker hands. You don't keep playing a losing hand because you've already put money in the pot. A PM who stays 18 months in a bad-fit role, justifying it by prior investment ('I've already given up X'), is making the classic sunk cost error. The 18 months are gone either way.","Key Takeaway":"You can't get back the time you've already spent — the only question is what the next unit of time is worth","Story Template":"Situation: I was [staying in/leaving] [role/company/project] for [sunk cost reasons / short-term discomfort], not based on [expected future value].\nAction: I used [Annie Duke's expected value framework / 'if starting from scratch' test] to evaluate [the decision], explicitly separating [past investment from future opportunity].\nResult: I [stayed/left] [role/company], which led to [outcome], and this [decision framework] changed how I approach [future career decisions]."},
+  {"Category":"Product Frameworks","Insight #":42,"Insight Name":"The Adjacent Possible: How to Find the Right Timing","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When evaluating whether the market is ready for your product idea","Framework Summary":"Airbnb was built on a convergence of enabling conditions: smartphones (mobile booking), digital payments (trust in online transactions), social networks (user profiles and reviews), and the 2008 financial crisis (people needed income from spare rooms). No single one was sufficient. Brian Chesky's framework: before building, map the enabling conditions that must exist. Too early = the infrastructure isn't there. The right time = multiple enabling conditions just became true.","Key Example":"Chesky says Airbnb couldn't have existed 5 years earlier — no smartphone cameras to photograph rooms, no PayPal ubiquity for trust, no Facebook for identity verification. The product was possible only when the 'adjacent possible' (all these enabling conditions) had been unlocked by other innovations. His lesson: if your idea requires convincing the world to change, you're too early.","Key Takeaway":"Great products don't change behavior — they arrive exactly when changing that behavior has become easy","Story Template":"Situation: We were [launching/considering] [product/feature] but uncertain whether [market/user behavior] was ready.\nAction: I mapped the enabling conditions required for [product success]: [enabling condition 1, 2, 3], assessed whether each was [present/emerging/absent], and recommended [launch/wait/pivot] based on the analysis.\nResult: We [launched at right time/waited for condition X / caught we were too early], which led to [success metric or avoided failure], and I use this framework now for [product timing decisions]."},
+  {"Category":"Product Frameworks","Insight #":43,"Insight Name":"The Painting Metaphor: Product as Art Direction","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When product direction lacks coherence or teams are building in different directions","Framework Summary":"Chesky uses a painting metaphor: the CEO/CPO is the art director, not the painter. But — crucially — you have to understand painting deeply to direct it well. The failure mode: leaders who set strategy without deep product intuition, leading to incoherent product visions that teams can't execute on. Chesky's corollary: 'Level of detail is not micromanagement. It's product craft.'","Key Example":"Chesky spent a full day reviewing the Airbnb booking flow with his team, going through every screen, every interaction, every edge case. Some observers called it micromanagement. His view: if the CEO doesn't care about the quality of each pixel, why should anyone? The result was a redesigned booking flow that became one of Airbnb's strongest conversion improvements.","Key Takeaway":"Leadership without craft produces strategy theater. Leaders who understand product deeply produce product companies.","Story Template":"Situation: Our product had [incoherent vision/quality issues/teams building in different directions] because [leadership was too removed from the product details].\nAction: I [engaged deeply with product details/reviewed screens personally/set quality standards], while [not taking over from the team], serving as [art director, not painter].\nResult: Product coherence improved, team [understood quality bar/aligned on vision], and [specific quality metric/user experience improvement] resulted from [the engagement]."},
+  {"Category":"Product Frameworks","Insight #":44,"Insight Name":"First-Principles Thinking in Product","Speaker":"Brian Chesky","Title/Company":"CEO, Airbnb","Context":"When industry norms or conventional wisdom are constraining your product thinking","Framework Summary":"Chesky studied Steve Jobs's approach to product: start from first principles, not industry conventions. Ask: what does the user actually need, not what does the industry provide? Airbnb's first-principles questioning of hotels: people don't want a hotel room, they want to feel at home in a new city. That insight drove every product decision.","Key Example":"Airbnb's Experiences product came from first-principles questioning: why do people travel? Not to see buildings, but to connect with local life. That question led to Experiences — local people hosting activities. It couldn't have come from studying the existing hotel/tour industry. It came from questioning why people travel at all.","Key Takeaway":"First principles beat best practices — best practices are the average of what already exists","Story Template":"Situation: My team was [following industry convention/building what competitors built] without questioning whether [that was actually what users needed].\nAction: I led a first-principles exercise: [stripped away assumptions, started from 'what does the user actually need'], and discovered [insight that challenged convention].\nResult: We [built different solution than industry norm], which [specific outcome], and the first-principles approach became [part of our team's problem-solving practice]."},
+  {"Category":"Growth Tactics","Insight #":45,"Insight Name":"Virality vs Word of Mouth: Two Very Different Engines","Speaker":"Casey Winters","Title/Company":"CPO, Eventbrite; Ex-Growth, Pinterest/Grubhub","Context":"When designing growth loops or understanding how your product spreads","Framework Summary":"Casey Winters distinguishes virality (built into product mechanics — each user creates more users through the product itself, like Dropbox's storage referrals) from word of mouth (users recommend out of satisfaction, not product mechanics). Most products have weak virality but can build strong WOM. The mistake: trying to engineer virality for products where it doesn't naturally fit.","Key Example":"Grubhub had no natural virality — ordering food doesn't require inviting friends. Casey focused on word-of-mouth: after a great delivery, a simple 'Tell a friend, get $5' prompt captured organic WOM at the moment of peak satisfaction. This converted genuine enthusiasm into measurable growth, instead of forcing mechanical virality.","Key Takeaway":"Viral mechanics without genuine product love produce growth that doesn't stick — earn WOM first","Story Template":"Situation: Our [growth loop/referral program] was underperforming because we were trying to [engineer virality] when our product actually drove [word-of-mouth satisfaction].\nAction: I redesigned our growth model around [WOM/virality as appropriate], specifically [capturing satisfaction moments/reducing friction for sharing] at [trigger point].\nResult: Organic [referral rate/NPS] improved by [X%], CAC decreased by [Y%], and I learned that [growth model insight]."},
+  {"Category":"Growth Tactics","Insight #":46,"Insight Name":"Pricing as Product: Monetization Strategy for PMs","Speaker":"Elena Verna","Title/Company":"Growth advisor (Amplitude, Miro, SurveyMonkey)","Context":"When pricing model isn't aligned with customer value or growth trajectory","Framework Summary":"Elena Verna's principle: pricing is a product decision, not a finance decision. Price communicates value, creates market segmentation, and can be a growth lever or a growth blocker. Most companies underprice (leaving revenue on the table) or misprice (misaligned with value delivered). The PM should own pricing experiments with the same rigor as feature experiments.","Key Example":"At SurveyMonkey, Elena found that their seat-based pricing was misaligned with how enterprises got value — through number of responses and integration depth, not seats. Shifting to outcome-based pricing signals increased enterprise ACV by 30% because the pricing model matched the value model.","Key Takeaway":"Your pricing model says what you believe your value is — make sure it matches what customers actually experience","Story Template":"Situation: Our [pricing/packaging] was [misaligned with customer value / causing friction at [stage]], affecting [revenue/conversion/expansion].\nAction: I led a [pricing experiment/model redesign], shifting from [old model] to [new model] that better aligned with [how customers experienced value].\nResult: [ACV/conversion/expansion] improved by [X%], customer [complaints about pricing dropped/renewals improved], and I learned that [pricing insight]."},
+  {"Category":"Growth Tactics","Insight #":47,"Insight Name":"The Compounding Growth Mindset: Retention Before Acquisition","Speaker":"Elena Verna","Title/Company":"Growth advisor (Amplitude, Miro, SurveyMonkey)","Context":"When your growth strategy prioritizes acquisition over retention","Framework Summary":"Elena Verna's law: fix retention before investing in acquisition. A leaky bucket (poor retention) cannot be filled with acquisition spend. The compounding math: 10% better retention compounds to dramatically more users over 12 months than 10% better acquisition. Yet most companies spend 80% of growth budget on acquisition, 20% on retention — the wrong allocation.","Key Example":"At Amplitude, Elena audited the growth budget and found $2M/year in acquisition channels feeding a 60% 90-day churn rate. The math: they were losing users faster than they could acquire them. She redirected 40% of acquisition budget to activation/retention improvements. 90-day churn dropped to 35%, making the acquisition budget 2x as effective.","Key Takeaway":"Acquisition fills the bucket; retention determines whether you have a bucket or a sieve","Story Template":"Situation: Our growth was [slowing/plateauing] despite [increasing acquisition spend], because [high churn/poor retention] was erasing gains.\nAction: I audited [the retention funnel], identified [specific drop-off point], and redirected [X% of growth budget] from acquisition to [activation/retention improvements].\nResult: [Churn rate] dropped from [X% to Y%], making our existing acquisition budget [Z% more effective], and [overall growth metric] improved by [A%]."},
+  {"Category":"Decision-Making","Insight #":48,"Insight Name":"Pre-Commitment Devices: Protecting Future You From Present You","Speaker":"Annie Duke","Title/Company":"Author, Thinking in Bets; Former poker champion","Context":"When you need to make important decisions and protect them from emotional override","Framework Summary":"Annie Duke advocates pre-commitment devices — rules you set in advance to prevent future emotional decision-making. Odysseus tied himself to the mast before hearing the Sirens. The PM version: pre-define success metrics before launching (so you can't move the goalposts), set experiment kill criteria before running experiments (so you don't extend failed experiments), define escalation triggers before conflict arises.","Key Example":"Annie worked with a PM who kept extending failed A/B tests hoping for different results ('just one more week'). The solution: write down your kill criteria before the test starts. 'If CTR doesn't improve by X% in 2 weeks, we kill it.' Once written, the test became a commitment device that prevented emotional extension.","Key Takeaway":"Your best defense against your own biases is to make decisions when you're least emotional about the outcome","Story Template":"Situation: My team was [extending failed experiments/moving goalposts/making decisions emotionally] because we hadn't pre-defined [success criteria/kill conditions].\nAction: I implemented pre-commitment devices: [defined success metrics before launch, wrote kill criteria before tests, set decision triggers before conflict], making criteria part of [the proposal/experiment design].\nResult: We made [better decisions/killed X failing initiatives sooner], avoiding [sunk cost extensions], and [saved time/resources/improved decision culture] in [specific way]."},
+  {"Category":"Decision-Making","Insight #":49,"Insight Name":"Thinking in Expected Value: The PM's Probability Mindset","Speaker":"Annie Duke","Title/Company":"Author, Thinking in Bets; Former poker champion","Context":"When making prioritization decisions or evaluating uncertain bets","Framework Summary":"Annie Duke's framework: every decision is a bet. The rational way to evaluate a bet: expected value = probability of success × value if successful, minus probability of failure × cost if it fails. Most PMs don't explicitly think in probabilities. The result: they're risk-averse on high-EV bets and risk-tolerant on low-EV bets, simply because the stakes feel different.","Key Example":"Annie analyzed a PM's decision to delay a risky feature (30% chance of working, but 5x revenue if it worked) in favor of a safe feature (90% chance of working, 1x revenue). The EV math: risky bet EV = 0.3×5 = 1.5x; safe bet EV = 0.9×1 = 0.9x. The PM was about to choose the lower-EV option because it felt safer.","Key Takeaway":"High probability of a small win is often worse than low probability of a large win — do the math before you decide","Story Template":"Situation: My team was [avoiding high-uncertainty bets / choosing safe features] without explicitly evaluating [expected value].\nAction: I introduced [expected value analysis / probability calibration] to our [prioritization process / experiment design], explicitly estimating [P(success) × impact] for each initiative.\nResult: We shifted prioritization toward [higher-EV bets], one of which [succeeded at X%] and [drove specific outcome], validating the [EV mindset over risk-aversion]."},
+  {"Category":"Leadership Behaviors","Insight #":50,"Insight Name":"The Daily Habits of Exceptional PMs","Speaker":"Shreyas Doshi","Title/Company":"Ex-PM at Stripe, Twitter, Google, Yahoo","Context":"When building sustainable high-performance habits as a PM","Framework Summary":"Shreyas Doshi's observation after working with hundreds of PMs: the great ones have daily habits that average PMs lack. These habits: (1) Write every day — thinking + communication clarity. (2) Read one piece of deep industry content daily. (3) Talk to one customer or customer-facing employee weekly. (4) Review key metrics before any meetings. (5) End each day with 'what's the one thing I should have done today that I didn't?'","Key Example":"At Stripe, Shreyas noticed that the PMs who grew fastest all kept decision journals — writing down their key decisions, the information they had, and their confidence levels. 6 months later, they'd review them. The pattern: they were overconfident on easy decisions and underconfident on hard ones. The journal revealed the bias and they corrected it.","Key Takeaway":"The gap between good PMs and great PMs isn't intelligence or strategy — it's daily habits that compound over years","Story Template":"Situation: My [growth/decision quality/team impact] had plateaued despite strong [execution/strategy work], because I lacked [consistent habits/reflection practices].\nAction: I implemented [daily writing/weekly customer contact/decision journal/metric review habit], making it non-negotiable for [X weeks].\nResult: Over [timeframe], I noticed [specific improvement: better decisions/clearer thinking/stronger customer intuition], and [one habit in particular — X] became fundamental to my [career growth/leadership approach]."}
+];
+
+// ========== STATE ==========
+let activeFilter = 'all';
+let activeSearch = '';
+
+// ========== CATEGORY TO TAG CLASS ==========
+const categoryTagClass = {
+  'Product Frameworks': 'tag-product',
+  'Growth Tactics': 'tag-growth',
+  'Leadership Behaviors': 'tag-leadership',
+  'Decision-Making': 'tag-decision',
+  'Communication': 'tag-comms',
+  'Strategy': 'tag-strategy',
+  'Career': 'tag-career',
+  'Customer Research': 'tag-research',
+  'Ops & Execution': 'tag-ops'
+};
+
+// ========== SPEAKER INITIALS ==========
+function getInitials(name) {
+  return name.split(' ').map(p => p[0]).join('').slice(0,2).toUpperCase();
+}
+
+// ========== RENDER CARDS ==========
+function renderCards() {
+  const grid = document.getElementById('insightsGrid');
+  const search = activeSearch.toLowerCase();
+
+  const filtered = INSIGHTS.filter(ins => {
+    const matchesFilter = activeFilter === 'all' ||
+      ins.Category === activeFilter ||
+      ins.Speaker === activeFilter;
+    const matchesSearch = !search ||
+      ins['Insight Name'].toLowerCase().includes(search) ||
+      ins.Speaker.toLowerCase().includes(search) ||
+      ins.Category.toLowerCase().includes(search) ||
+      ins['Framework Summary'].toLowerCase().includes(search) ||
+      ins['Key Takeaway'].toLowerCase().includes(search) ||
+      ins.Context.toLowerCase().includes(search);
+    return matchesFilter && matchesSearch;
+  });
+
+  document.getElementById('filterCount').textContent = filtered.length + ' insight' + (filtered.length !== 1 ? 's' : '');
+
+  if (filtered.length === 0) {
+    grid.innerHTML = `<div class="empty-state">
+      <div class="empty-state-icon">🔍</div>
+      <p class="empty-title">No insights match your search</p>
+    </div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.map(ins => {
+    const tagClass = categoryTagClass[ins.Category] || 'tag-product';
+    const num = ins['Insight #'];
+    const template = ins['Story Template'] || '';
+    // Format template with colored labels
+    const formattedTemplate = template
+      .replace(/^(Situation:)/gm, '<span class="sar-label">Situation:</span>')
+      .replace(/^(Action:)/gm, '<span class="sar-label">Action:</span>')
+      .replace(/^(Result:)/gm, '<span class="sar-label">Result:</span>');
+
+    return `
+    <article class="card" id="card-${num}" onclick="toggleCard(${num}, event)">
+      <div class="card-header">
+        <div class="card-meta">
+          <span class="card-num">#${num}</span>
+          <svg class="card-expand-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </div>
+        <h3 class="card-title">${ins['Insight Name']}</h3>
+        <div class="card-speaker">
+          <div class="speaker-avatar">${getInitials(ins.Speaker)}</div>
+          <span>${ins.Speaker} · ${ins['Title/Company']}</span>
+        </div>
+      </div>
+      <div class="card-tags">
+        <span class="tag ${tagClass}">${ins.Category}</span>
+        <span class="tag" style="background:var(--color-surface-2);color:var(--color-text-faint);border:1px solid var(--color-border);">${ins.Context.slice(0, 40)}${ins.Context.length > 40 ? '…' : ''}</span>
+      </div>
+      <div class="card-takeaway">"${ins['Key Takeaway']}"</div>
+
+      <div class="card-body">
+        <div class="card-section">
+          <div class="card-section-label">Framework</div>
+          <p class="card-section-text">${ins['Framework Summary']}</p>
+        </div>
+        <div class="card-section">
+          <div class="card-section-label">Interview Story Template</div>
+          <div class="story-template-box">${formattedTemplate}</div>
+        </div>
+        <div class="card-actions">
+          <button class="btn-use-ai" onclick="openModal(${num}, event)">Use with AI →</button>
+          <button class="btn-copy-template" onclick="copyTemplate(${num}, event)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy template
+          </button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+
+// ========== TOGGLE CARD ==========
+function toggleCard(num, event) {
+  if (event.target.closest('.card-actions')) return;
+  const card = document.getElementById('card-' + num);
+  card.classList.toggle('expanded');
+}
+
+// ========== FILTER ==========
+function setFilter(filter, btn) {
+  activeFilter = filter;
+  document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  renderCards();
+}
+
+function filterCards() {
+  activeSearch = document.getElementById('searchInput').value;
+  renderCards();
+}
+
+// ========== COPY TEMPLATE ==========
+function copyTemplate(num, event) {
+  event.stopPropagation();
+  const ins = INSIGHTS.find(i => i['Insight #'] === num);
+  if (!ins) return;
+  navigator.clipboard.writeText(ins['Story Template'] || '').then(() => {
+    const btn = event.currentTarget;
+    const orig = btn.innerHTML;
+    btn.innerHTML = '✓ Copied';
+    btn.style.color = '#2e7d4a';
+    btn.style.borderColor = '#2e7d4a';
+    setTimeout(() => { btn.innerHTML = orig; btn.style.color = ''; btn.style.borderColor = ''; }, 2000);
+  });
+}
+
+// ========== MODAL ==========
+function openModal(num, event) {
+  event.stopPropagation();
+  const ins = INSIGHTS.find(i => i['Insight #'] === num);
+  if (!ins) return;
+
+  document.getElementById('modalTitle').textContent = ins['Insight Name'];
+  document.getElementById('modalInsightRef').innerHTML =
+    `<strong>${ins.Speaker}</strong> · ${ins['Title/Company']}<br>
+    <em>"${ins['Key Takeaway']}"</em>`;
+
+  const prompt = `You are a PM interview coach helping me craft a compelling behavioral story.
+
+Here is the framework I want to use as the foundation:
+
+Framework: ${ins['Insight Name']} (by ${ins.Speaker})
+Summary: ${ins['Framework Summary']}
+Story Template:
+${ins['Story Template']}
+
+My rough story notes (add your bullet points below this line):
+---
+
+
+---
+
+Please:
+1. Write a 200-250 word STAR-format answer using my notes above, making the "${ins['Insight Name']}" framework central to the narrative
+2. Quantify the impact in the Result — ask me if I haven't provided numbers
+3. End with a "what I now do differently" insight line that shows growth
+4. Keep it conversational — something you'd actually say in an interview, not a press release`;
+
+  document.getElementById('modalPromptArea').value = prompt;
+
+  const overlay = document.getElementById('modalOverlay');
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function closeModalOutside(event) {
+  if (event.target === document.getElementById('modalOverlay')) closeModal();
+}
+
+function copyModalPrompt() {
+  const text = document.getElementById('modalPromptArea').value;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.getElementById('modalCopyBtn');
+    btn.innerHTML = '✓ Copied!';
+    btn.style.background = '#2e7d4a';
+    setTimeout(() => {
+      btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy prompt';
+      btn.style.background = '';
+    }, 2000);
+  });
+}
+
+// ========== MASTER PROMPT COPY ==========
+function copyMasterPrompt() {
+  const activeTab = document.querySelector('.prompt-content:not([style*="none"])');
+  const text = activeTab ? activeTab.querySelector('.prompt-text').innerText : '';
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.getElementById('masterCopyBtn');
+    btn.classList.add('copied');
+    btn.innerHTML = '✓ Copied';
+    setTimeout(() => {
+      btn.classList.remove('copied');
+      btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy prompt';
+    }, 2000);
+  });
+}
+
+// ========== TABS ==========
+function switchTab(btn, tabId) {
+  document.querySelectorAll('.prompt-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.prompt-content').forEach(c => c.style.display = 'none');
+  btn.classList.add('active');
+  document.getElementById(tabId).style.display = 'block';
+}
+
+// ========== DOWNLOAD CONTEXT FILE ==========
+function downloadContextFile() {
+  window.open('pm_insights_full_context.txt', '_blank');
+}
+
+// ========== LINKEDIN SHARE ==========
+function shareOnLinkedIn() {
+  const siteUrl = window.location.href.split('?')[0];
+  const postText = `🎯 I just discovered this free PM interview toolkit and had to share it.
+
+Lenny Rachitsky recently shared his podcast transcripts. Ayushman Jain (↗️ https://www.linkedin.com/in/ayushmanjain/) turned 50 of the best frameworks from the world’s top PMs — Shreyas Doshi, Brian Chesky, Gokul Rajaram, Teresa Torres, Annie Duke and more — into ready-to-use STAR-format interview story templates.
+
+The coolest part: there’s a built-in AI prompt generator. You pick a framework, paste your rough work notes, and get a polished 200-word behavioral story back.
+
+Free, no sign-up, link in comments ↓
+
+#ProductManagement #PMInterview #CareerGrowth #LennysPodcast`;
+
+  const linkedInUrl = 'https://www.linkedin.com/feed/?shareActive=true&text=' + encodeURIComponent(postText);
+  window.open(linkedInUrl, '_blank', 'noopener,noreferrer');
+}
+
+// ========== THEME TOGGLE ==========
+(function(){
+  const t = document.querySelector('[data-theme-toggle]');
+  const r = document.documentElement;
+  let d = r.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  r.setAttribute('data-theme', d);
+  function updateIcon() {
+    if (!t) return;
+    t.innerHTML = d === 'dark'
+      ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+      : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    t.setAttribute('aria-label', 'Switch to ' + (d === 'dark' ? 'light' : 'dark') + ' mode');
+  }
+  updateIcon();
+  if (t) t.addEventListener('click', () => {
+    d = d === 'dark' ? 'light' : 'dark';
+    r.setAttribute('data-theme', d);
+    updateIcon();
+  });
+})();
+
+// ========== KEYBOARD ==========
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
+
+// ========== INIT ==========
+renderCards();
+</script>
+</body>
+</html>
